@@ -4,7 +4,7 @@ Meus estudos de criptografia e ataques de canal lateral, escritos à mão no Obs
 
 **Acesse: [rafaelsampa.github.io/study-map](https://rafaelsampa.github.io/study-map)**
 
-[![Grafo das notas](assets/graph-preview.svg)](https://rafaelsampa.github.io/study-map)
+[![Grafo das notas](assets/graph-preview.png)](https://rafaelsampa.github.io/study-map)
 
 ## O que tem aqui
 
