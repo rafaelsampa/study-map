@@ -1,0 +1,1349 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Terra de Ooo Linha · Novos Caminhos</title><style>
+:root{--bg:#16141d;--painel:#1f1c29;--texto:#ece6da;--fraco:#a59fb3;--destaque:#d9b25f;--borda:#353046}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--texto);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--destaque)}
+header.topo{padding:14px 20px;border-bottom:1px solid var(--borda);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header.topo a{text-decoration:none}
+header.topo .marca{font-weight:700;letter-spacing:.5px}
+main{max-width:860px;margin:0 auto;padding:24px 20px 60px}
+main img{max-width:100%;border-radius:8px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95em;display:block;overflow-x:auto}
+th,td{border:1px solid var(--borda);padding:6px 10px;text-align:left}
+th{background:var(--painel)}
+code{background:var(--painel);padding:1px 5px;border-radius:4px}
+pre{background:var(--painel);padding:12px;border-radius:8px;overflow:auto}
+blockquote{border-left:3px solid var(--destaque);margin:12px 0;padding:4px 14px;color:var(--fraco)}
+.quebrado{color:var(--fraco);text-decoration:underline dotted}
+.omitida{color:var(--fraco);font-style:italic}
+.arvore ul{list-style:none;padding-left:18px;margin:4px 0}
+.arvore>ul{padding-left:0}
+.arvore summary{cursor:pointer;color:var(--fraco)}
+.cartoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.cartao{background:var(--painel);border:1px solid var(--borda);border-radius:10px;padding:16px;text-decoration:none;color:var(--texto)}
+.cartao b{color:var(--destaque);display:block;margin-bottom:4px}
+
+html,body{height:100%;overflow:hidden}
+#palco{position:fixed;inset:56px 0 0 0;overflow:hidden;cursor:grab;touch-action:none;background:radial-gradient(circle,#2a2636 1px,transparent 1px) 0 0/24px 24px}
+#mundo{position:absolute;left:0;top:0;transform-origin:0 0}
+.no{position:absolute;border-radius:10px;border:2px solid var(--borda);background:var(--painel);overflow:hidden;display:flex;flex-direction:column}
+.no .conteudo{padding:10px 14px;overflow:auto;flex:1;font-size:15px}
+.no .conteudo h1,.no .conteudo h2,.no .conteudo h3{margin:.2em 0}
+.no .cab{padding:6px 12px;font-size:13px;border-bottom:1px solid var(--borda);background:rgba(0,0,0,.2)}
+.no .cab a{text-decoration:none}
+.grupo{position:absolute;border:2px solid var(--borda);border-radius:14px;background:rgba(255,255,255,.02)}
+.grupo .rotulo{position:absolute;top:-34px;left:0;font-size:22px;font-weight:700;white-space:nowrap}
+svg#linhas{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.dica{position:fixed;right:12px;bottom:12px;background:var(--painel);border:1px solid var(--borda);border-radius:8px;padding:6px 10px;font-size:13px;color:var(--fraco)}
+</style></head><body><header class="topo"><a class="marca" href="../../index.html">Novos Caminhos · Terra de Ooo</a><a href="../../index.html">Início</a></header><div id="palco"><div id="mundo" data-limites='{"minX": -3487, "maxX": 6868, "minY": -5960, "maxY": 3044}'><svg id="linhas" width="1" height="1"><defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8c86a0"/></marker></defs><path d="M2897.0,1241 C2897.0,941 2096.0,852 2096.0,552" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3157,1491.0 C3281.5,1491.0 3276.5,1361.5 3401,1361.5" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3157,1491.0 C3385.3333333333335,1491.0 3324.6666666666665,1780.0 3553,1780.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2897.0,1741 C2897.0,1801 2897.0,1825 2897.0,1885" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2096.0,349 C2096.0,91.0 1987.0,-58.0 1987.0,-316" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1647,-574.5 C1363.5,-574.5 1134.5,-629.0 851,-629.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1987.0,-833 C1987.0,-1133 2110.5,-1316 2110.5,-1616" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3259,716.5 C3319,716.5 3339,736.0 3399,736.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3780,736.0 C3910.6666666666665,736.0 3868.3333333333335,909.0 3999,909.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M4195.5,800 C4195.5,740 4195.5,826 4195.5,766" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3048.0,881 C3048.0,1103.6666666666667 3216.3333333333335,1158.0 3439,1158.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3589.5,859 C3589.5,957.1666666666666 3564.0,1029.8333333333333 3564.0,1128" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M4195.5,1018 C4195.5,1233.5 3904.5,1158.0 3689,1158.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M4195.5,706 C4195.5,646 4195.5,691 4195.5,631" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2897.0,2154 C2897.0,2362.1666666666665 3190.5,2276.8333333333335 3190.5,2485" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2897.0,2154 C2897.0,2296.6666666666665 3234.0,2102.3333333333335 3234.0,2245" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3084,2019.5 C3320.1666666666665,2019.5 3316.8333333333335,1780.0 3553,1780.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2897.0,2154 C2897.0,2269.5 2802.5,2290.5 2802.5,2406" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2897.0,2154 C2897.0,2250.1666666666665 2733.1666666666665,2182.5 2637,2182.5" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2897.0,2154 C2897.0,2317.8333333333335 2768.8333333333335,2353.5 2605,2353.5" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2637,1491.0 C2337,1491.0 2144,1000.5 1844,1000.5" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2096.0,552 C2096.0,785.5 2077.5,1000.5 1844,1000.5" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1987.0,-833 C1987.0,-1107.3333333333333 1363.0,-757.6666666666667 1363.0,-1032" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3865,1780.0 C4165,1780.0 4060,2218.5 4360,2218.5" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2110.5,-1780 C2110.5,-2080 2191.5,-2380 2191.5,-2680" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2522,-3000.0 C2822,-3000.0 3668,-4020.0 3968,-4020.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M4773.0,-2618 C4773.0,-2918 4248.0,-3460 4248.0,-3760" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2191.5,-3320 C2191.5,-3620 2455.5,-4480 2455.5,-4780" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3968,-4020.0 C3668,-4020.0 3065,-5070.0 2765,-5070.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2522,-3000.0 C2822,-3000.0 4173,-2340.0 4473,-2340.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1382.0,-1323 C-1382.0,-1623 -2960.0,-2590 -2960.0,-2890" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-377,-1020.0 C-677,-1020.0 -882,-1123.0 -1182,-1123.0" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1382.0,-923 C-1382.0,-631.6666666666667 -1502.0,-460.3333333333333 -1502.0,-169" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-177.0,-917 C-177.0,-617 -1002,-65.5 -1302,-65.5" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M520,-629.0 C224.0,-629.0 319.0,-1020.0 23,-1020.0" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1502.0,38 C-1502.0,338 -1382.0,1055 -1382.0,1355" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1702,-65.5 C-2002,-65.5 -2587,445.0 -2887,445.0" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-2960.0,-2890 C-2960.0,-2590 -2886.5,-1480 -2886.5,-1180" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-2886.5,-999 C-2886.5,-699 -3187.0,-171 -3187.0,129" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M5503,1898.0 C5803,1898.0 5989.0,2100 5989.0,2400" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M696.0,-2480 C696.0,-2180 -177.0,-1423 -177.0,-1123" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M496,-2580.0 C196,-2580.0 40,-2805.0 -260,-2805.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1861,-3000.0 C1561,-3000.0 1196,-2580.0 896,-2580.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1062,1595.5 C-762,1595.5 438.0,1253 438.0,1553" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2703,-20.0 C2843.5,-20.0 2740.5,-263.5 2881,-263.5" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1163,-1136.0 C1070.3333333333333,-1136.0 1141.6666666666667,-1300.0 1049,-1300.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1163,-1136.0 C1053.3333333333333,-1136.0 1158.6666666666667,-921.0 1049,-921.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1582,-1123.0 C-1671.3333333333333,-1123.0 -1632.6666666666667,-1251.0 -1722,-1251.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M5073,-2340.0 C5258.333333333333,-2340.0 5084.666666666667,-1981.0 5270,-1981.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M4773.0,-2618 C4773.0,-2767.0 4919.0,-2770.0 5068,-2770.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M5631.0,-2541 C5631.0,-2674.0 5594.0,-2770.0 5461,-2770.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M4773.0,-2618 C4773.0,-2842.0 4567.0,-2860.0 4343,-2860.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M5801,-2381.0 C5970.166666666667,-2381.0 6267.5,-2509.1666666666665 6267.5,-2340" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M5073,-2340.0 C5216.0,-2340.0 5318.0,-2381.0 5461,-2381.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2327,-574.5 C2627,-574.5 3159,-721.0 3459,-721.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M3975,-721.0 C4275,-721.0 4773.0,-1762 4773.0,-2062" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2515.0,129 C2515.0,274.0 2694.0,240.0 2839,240.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1987.0,-316 C1987.0,-104.0 2115.0,-20.0 2327,-20.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2396,450.5 C2631.6666666666665,450.5 2601.3333333333335,716.5 2837,716.5" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M5264.5,-2900 C5264.5,-3032.8333333333335 5430.166666666667,-3000.0 5563,-3000.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1987.0,-833 C1987.0,-1071.5 2290.5,-1006.5 2529,-1006.5" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2191.5,-3320 C2191.5,-3460.5 2282.5,-3510.0 2423,-3510.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M5718,2647.5 C5587.666666666667,2647.5 5426.5,2616.6666666666665 5426.5,2747" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1639.0,1120 C1639.0,1205.1666666666667 1504.5,1155.8333333333333 1504.5,1241" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1434,1000.5 C1134,1000.5 978,1784.5 678,1784.5" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-260,-2805.0 C-120.66666666666666,-2805.0 -156.33333333333334,-2980.0 -17,-2980.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2191.5,-3320 C2191.5,-3468.1666666666665 2125.1666666666665,-3550.0 1977,-3550.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1563,-3550.0 C1448.6666666666667,-3550.0 1330.0,-3545.6666666666665 1330.0,-3660" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M4689,2218.5 C4989,2218.5 5418,2647.5 5718,2647.5" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M4524.5,2120 C4524.5,1820 4978,1898.0 5278,1898.0" stroke="#0055ff" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2455.5,-4780 C2455.5,-4536.833333333333 2309.1666666666665,-4440.0 2066,-4440.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2455.5,-5360 C2455.5,-5561.5 2267.5,-5575.0 2066,-5575.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-617,-4071.0 C-456.66666666666663,-4071.0 -357.33333333333337,-4010.0 -197,-4010.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1363.0,-1240 C1363.0,-1321.3333333333333 1493.0,-1272.6666666666667 1493.0,-1354" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M4528,-4020.0 C4778.666666666667,-4020.0 4679.333333333333,-3670.0 4930,-3670.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1382.0,-1323 C-1382.0,-1448.5 -1307.5,-1499.5 -1182,-1499.5" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1182,-1123.0 C-1079.5,-1123.0 -1184.5,-915.5 -1082,-915.5" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1962.0,-1094 C-1962.0,-1001.5 -2084.5,-1031.5 -2084.5,-939" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-1382.0,-923 C-1382.0,-822.6666666666666 -1582.0,-922.3333333333334 -1582.0,-822" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M1639.0,1120 C1639.0,1306.3333333333333 2020.0,1111.6666666666667 2020.0,1298" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M2020.0,1531 C2020.0,1729.3333333333333 1738.0,1645.6666666666667 1738.0,1844" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-817,-2805.0 C-1117,-2805.0 -1384,-2870.0 -1684,-2870.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-2084,-2870.0 C-2364.6666666666665,-2870.0 -2359.3333333333335,-3156.0 -2640,-3156.0" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-538.5,-2570 C-538.5,-2436.1666666666665 -510.83333333333337,-2330.0 -377,-2330.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-538.5,-3040 C-538.5,-3156.1666666666665 -617.0,-3193.8333333333335 -617.0,-3310" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M-617.0,-3660 C-617.0,-3804.1666666666665 -768.5,-3796.8333333333335 -768.5,-3941" stroke="#44cf6e" stroke-width="3" fill="none" marker-end="url(#seta)"/><path d="M6260,2647.5 C6320,2647.5 6320,2600.0 6380,2600.0" stroke="#8c86a0" stroke-width="3" fill="none" marker-end="url(#seta)"/></svg><div class="grupo" style="left:1271px;top:348px;width:3849px;height:2560px;border-color:#44cf6e;background:#44cf6e14;"><div class="rotulo" style="color:#44cf6e">Região de Komeku</div></div><div class="grupo" style="left:896px;top:-4220px;width:2727px;height:2500px;border-color:#53dfdd;background:#53dfdd14;"><div class="rotulo" style="color:#53dfdd">Ka Zana Tree - Planíces</div></div><div class="grupo" style="left:696px;top:-1720px;width:3021px;height:2068px;border-color:#e0de71;background:#e0de7114;"><div class="rotulo" style="color:#e0de71">Região do Sacro Império</div></div><div class="grupo" style="left:3859px;top:-3200px;width:2575px;height:1780px;border-color:#e9973f;background:#e9973f14;"><div class="rotulo" style="color:#e9973f">Montanhas Marciais - Reino Anão</div></div><div class="grupo" style="left:-1237px;top:-4280px;width:2133px;height:2126px;border-color:#e100ff;background:#e100ff14;"><div class="rotulo" style="color:#e100ff">Terras Doces - Reino Doce</div></div><div class="grupo" style="left:-3487px;top:-3700px;width:2250px;height:2002px;border-color:#ffebeb;background:#ffebeb14;"><div class="rotulo" style="color:#ffebeb">Antigo Reino de Comeraba</div></div><div class="grupo" style="left:1466px;top:-5920px;width:2015px;height:1700px;border-color:#00b3ff;background:#00b3ff14;"><div class="rotulo" style="color:#00b3ff">Montanhas Invernais - Reino Gelido</div></div><div class="grupo" style="left:-2122px;top:974px;width:1730px;height:1513px;border-color:#ff5900;background:#ff590014;"><div class="rotulo" style="color:#ff5900">Terras Ardentes - Reino Draconico</div></div><div class="grupo" style="left:5120px;top:1628px;width:1748px;height:1416px;border-color:#53dfdd;background:#53dfdd14;"><div class="rotulo" style="color:#53dfdd">Ilha Evermeet - Reino Elfo</div></div><div class="grupo" style="left:-2282px;top:-1698px;width:1802px;height:1178px;border-color:#9bd7fd;background:#9bd7fd14;"><div class="rotulo" style="color:#9bd7fd">Lago</div></div><div class="grupo" style="left:-392px;top:1238px;width:1663px;height:1101px;border-color:#a882ff;background:#a882ff14;"><div class="rotulo" style="color:#a882ff">Deserto Desolado</div></div><div class="no" style="left:-17px;top:-3070px;width:440px;height:180px;border-color:#a882ff;"><div class="cab"><a href="terras-doces/criancas-no-rio.html">Criancas no Rio ↗</a></div><div class="conteudo"><p>Um grupo de crianças 3 estão tentando levar "Baldes"* de volta para o Reino, mas parece muito difícil por conta da desnutrição. Ou não, só porque é difícil.</p>
+<p>Se ajudarem vão conhecer o pai deles, que esta lutando pelo direito de não precisar vender a preço baixo seus "Crops" da fazenda, vender a um preço baixo eles vão passar mais fome, e nem sobreviver da própria agricultura. (Imposto injusto)</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a></li>
+</ul></div></div><div class="no" style="left:571px;top:-2830px;width:250px;height:60px;border-color:#1505f0;"><div class="conteudo"><p>Ponte</p></div></div><div class="no" style="left:496px;top:-2680px;width:400px;height:200px;border-color:#1e00ff;"><div class="cab"><a href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O rio corta o continente como uma estrada de água, largo e calmo. Barcaças de todos os reinos sobem e descem, e nas margens surgem vilas de pescadores, mercados flutuantes e, de vez em quando, a silhueta de uma torre solitária.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: eixo de viagem que liga quase todos os reinos.</li>
+<li>Conecta <a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a>, <a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a>, <a class="interno" href="../ordenar/litu-ignas-reino-draconico.html">Litu Ignas - Reino Draconico</a>, <a class="interno" href="../ordenar/reino-lam-bida.html">Reino Lam Bida</a> e <a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+<li><a class="interno" href="../ordenar/litu-ignas-reino-draconico.html">Litu Ignas - Reino Draconico</a></li>
+<li><a class="interno" href="../ordenar/reino-lam-bida.html">Reino Lam Bida</a></li>
+<li><a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a></li>
+<li><a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a></li>
+<li><a class="interno" href="../ordenar/trilha-oeste-rio.html">Trilha Oeste - Rio</a></li>
+</ul></div></div><div class="no" style="left:-377px;top:-2480px;width:360px;height:300px;border-color:#a882ff;"><div class="cab"><a href="terras-doces/cena-reino-em-praga.html">Cena - Reino em Praga ↗</a></div><div class="conteudo"><p>O Reino Doce esta entrando em estado de calamidade, pois uma praga misteriosa esta assolando as plantações e o Rio. As pessoas estão ficando cada vez mais doentes e desnutridas. </p>
+<p>A Família real é (nao sei ainda se é GOOD ou  BAD) mas ela também nao sabe como resolver essa "Fúria de Deus"</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a></li>
+</ul></div></div><div class="no" style="left:-817px;top:-3040px;width:557px;height:470px;border-color:#44cf6e;"><div class="cab"><a href="terras-doces/terras-doces-reino.html">Terras Doces - Reino ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O cheiro chega antes da cidade: açúcar queimado e frutas maduras. As casas parecem de doce, com telhados coloridos e janelas redondas. Mas as ruas estão vazias demais, e de algumas portas fechadas vem o som de alguém tossindo.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Reino Sucre. Cena principal: <a class="interno" href="terras-doces/cena-reino-em-praga.html">Cena - Reino em Praga</a>, o reino sofre uma praga.</li>
+<li>Quest: <a class="interno" href="terras-doces/criancas-no-rio.html">Criancas no Rio</a>.</li>
+<li>A <a class="interno" href="terras-doces/cidade-dos-magos.html">Cidade dos Magos</a> fica na região.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Cena - Reino em Praga<br />
+• Ajudar Crianças no Rio</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="terras-doces/caverna-jotun.html">Caverna Jotun</a></li>
+<li><a class="interno" href="terras-doces/cena-reino-em-praga.html">Cena - Reino em Praga</a></li>
+<li><a class="interno" href="antigo-reino-de-comeraba/cidade-dos-ladroes.html">Cidade dos Ladrões</a></li>
+<li><a class="interno" href="terras-doces/cidade-dos-magos.html">Cidade dos Magos</a></li>
+<li><a class="interno" href="terras-doces/criancas-no-rio.html">Criancas no Rio</a></li>
+<li><a class="interno" href="terras-doces/dragao-vermelho-ou.html">Dragão Vermelho... ou</a></li>
+<li><a class="interno" href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+</ul></div></div><div class="no" style="left:-920px;top:-4201px;width:303px;height:260px;border-color:#e9973f;"><div class="cab"><a href="terras-doces/caverna-jotun.html">Caverna Jotun ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A entrada da caverna é tão alta que caberia uma casa de pé. No chão, pegadas do tamanho de carroças afundam na rocha. Lá dentro, o calor sobe em ondas, e um brilho vermelho pulsa no fundo, no ritmo de uma respiração.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: "Jotun" sugere gigantes. A caverna pode ser de um gigante, ou de algo que se disfarça de um.</li>
+<li>Leva ao <a class="interno" href="terras-doces/dragao-vermelho-ou.html">Dragão Vermelho... ou</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="terras-doces/cidade-dos-magos.html">Cidade dos Magos</a></li>
+<li><a class="interno" href="terras-doces/dragao-vermelho-ou.html">Dragão Vermelho... ou</a></li>
+<li><a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a></li>
+</ul></div></div><div class="no" style="left:-817px;top:-3660px;width:400px;height:350px;border-color:#44cf6e;"><div class="cab"><a href="terras-doces/cidade-dos-magos.html">Cidade dos Magos ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Torres finas e tortas se erguem em ângulos impossíveis, ligadas por pontes que flutuam sem apoio. Luzes de todas as cores piscam nas janelas, e de vez em quando uma explosão abafada sacode o ar, seguida de risadas.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: cidade de estudiosos de magia no Reino Sucre.</li>
+<li>Na Sessão 1 do RPG CASAS, leva à Taverna Mágica e à Fenda.</li>
+<li>Bom lugar pra procurar cura pra praga das <a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="terras-doces/caverna-jotun.html">Caverna Jotun</a></li>
+<li><a class="interno" href="../docs/lore-terra-de-ooo.html">Lore - Terra de Ooo</a></li>
+<li><a class="interno" href="../docs/sessoes-e-narrativas.html">Sessões e Narrativas</a></li>
+<li><a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a></li>
+</ul></div></div><div class="no" style="left:-197px;top:-4160px;width:420px;height:300px;border-color:#53dfdd;"><div class="cab"><a href="terras-doces/dragao-vermelho-ou.html">Dragão Vermelho... ou ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Sobre uma montanha de ouro, uma forma enorme e escamosa se mexe. Asas se abrem, olhos se acendem. Mas quando a fumaça baixa, algo parece errado: o dragão é grande demais, o brilho é falso, e a voz que sai dele treme.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>O "ou" do título é o gancho: talvez não seja um dragão de verdade.</li>
+<li>Rascunho: ilusão, um ser pequeno se escondendo atrás de uma, ou um dragão muito velho e fraco.</li>
+<li>Fica na <a class="interno" href="terras-doces/caverna-jotun.html">Caverna Jotun</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="terras-doces/caverna-jotun.html">Caverna Jotun</a></li>
+<li><a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a></li>
+</ul></div></div><div class="no" style="left:-377px;top:-1123px;width:400px;height:206px;border-color:#1e00ff;"><div class="cab"><a href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O rio corta o continente como uma estrada de água, largo e calmo. Barcaças de todos os reinos sobem e descem, e nas margens surgem vilas de pescadores, mercados flutuantes e, de vez em quando, a silhueta de uma torre solitária.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: eixo de viagem que liga quase todos os reinos.</li>
+<li>Conecta <a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a>, <a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a>, <a class="interno" href="../ordenar/litu-ignas-reino-draconico.html">Litu Ignas - Reino Draconico</a>, <a class="interno" href="../ordenar/reino-lam-bida.html">Reino Lam Bida</a> e <a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+<li><a class="interno" href="../ordenar/litu-ignas-reino-draconico.html">Litu Ignas - Reino Draconico</a></li>
+<li><a class="interno" href="../ordenar/reino-lam-bida.html">Reino Lam Bida</a></li>
+<li><a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a></li>
+<li><a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a></li>
+<li><a class="interno" href="../ordenar/trilha-oeste-rio.html">Trilha Oeste - Rio</a></li>
+</ul></div></div><div class="no" style="left:-1182px;top:-1591px;width:342px;height:183px;border-color:#a882ff;"><div class="cab"><a href="lago-da-torre/fenda-das-sombras.html">Fenda das Sombras ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+No fundo da torre, o ar fica frio e pesado. Numa parede de pedra, uma rachadura vertical brilha em roxo escuro, e dela escorre algo que parece fumaça, mas cai para baixo como água. Olhar por muito tempo dá a sensação de que alguém, do outro lado, está olhando de volta.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Portal natural para a Noitosfera, que a Bruxa "protege".</li>
+<li>Regras da Noitosfera: o que se esquece some, o tempo é ilusão, sonhos viram reais (ver <a class="interno" href="../docs/lore-dimensoes-e-planos.html">Lore - Dimensões e Planos</a>).</li>
+<li>Por que a Bruxa guarda a fenda? Pra impedir que algo saia, ou que alguém entre?</li>
+</ul>
+<h2>Anotações</h2>
+<p>Um portal natural para a dimensão das Sombras, que a Bruxa "Protege".</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a></li>
+</ul></div></div><div class="no" style="left:520px;top:-738px;width:331px;height:218px;border-color:#53dfdd;"><div class="cab"><a href="../ordenar/trilha-oeste-rio.html">Trilha Oeste - Rio ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A estrada sai do Império pelo oeste e desce em direção ao som de água corrente. O mato fica mais verde, o ar mais úmido, e logo vocês avistam o rio largo que corta as Terras de Ooo, cheio de barcaças carregadas descendo devagar.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Liga o <a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a> ao <a class="interno" href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo</a>.</li>
+<li>Encontro possível: barqueiros que cobram passagem, ou contrabandistas fugindo de templários.</li>
+<li>Do rio dá pra seguir até a <a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a>, as <a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a> ou o reino dracônico.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+<li><a class="interno" href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo</a></li>
+</ul></div></div><div class="no" style="left:-1082px;top:-1009px;width:382px;height:187px;border-color:#a882ff;"><div class="cab"><a href="lago-da-torre/enigma-da-bruxa.html">Enigma da Bruxa ↗</a></div><div class="conteudo"><p>O mesmo Enigma que paralisou vocês na sala do trono da Rainha de Komeku.<br />
+Aparentemente a Bruxa usa essa magia também.</p>
+<p>"Quem que fez isso conosco? o Velho esta aqui?"</p>
+<p>Na verdade Foi o Velho que roubou esse pergaminho da Bruxa, ela odeia ele.</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a></li>
+</ul></div></div><div class="no" style="left:-1743px;top:-822px;width:322px;height:167px;border-color:#53dfdd;"><div class="cab"><a href="lago-da-torre/historia-da-bruxa.html">Historia da Bruxa ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Dizem os barqueiros do rio que a Bruxa do Oeste já foi uma princesa. Que se trancou na torre depois de uma guerra que ninguém lembra direito. E que, nas noites de lua nova, dá pra ouvir alguém tocando um instrumento de cordas lá no alto.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Nas suas notas ela é a Bruxa do Oeste, Marceline, uma das <a class="interno" href="../ordenar/x-grandes-magos.html">X Grandes Magos</a>.</li>
+<li>Ela guarda a <a class="interno" href="lago-da-torre/fenda-das-sombras.html">Fenda das Sombras</a>. Não é necessariamente vilã.</li>
+<li>Rascunho: decida se ela é aliada, ameaça ou as duas coisas.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a></li>
+</ul></div></div><div class="no" style="left:-1702px;top:-169px;width:400px;height:207px;border-color:#1e00ff;"><div class="cab"><a href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O rio corta o continente como uma estrada de água, largo e calmo. Barcaças de todos os reinos sobem e descem, e nas margens surgem vilas de pescadores, mercados flutuantes e, de vez em quando, a silhueta de uma torre solitária.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: eixo de viagem que liga quase todos os reinos.</li>
+<li>Conecta <a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a>, <a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a>, <a class="interno" href="../ordenar/litu-ignas-reino-draconico.html">Litu Ignas - Reino Draconico</a>, <a class="interno" href="../ordenar/reino-lam-bida.html">Reino Lam Bida</a> e <a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+<li><a class="interno" href="../ordenar/litu-ignas-reino-draconico.html">Litu Ignas - Reino Draconico</a></li>
+<li><a class="interno" href="../ordenar/reino-lam-bida.html">Reino Lam Bida</a></li>
+<li><a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a></li>
+<li><a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a></li>
+<li><a class="interno" href="../ordenar/trilha-oeste-rio.html">Trilha Oeste - Rio</a></li>
+</ul></div></div><div class="no" style="left:-3487px;top:129px;width:600px;height:632px;border-color:#44cf6e;"><div class="cab"><a href="../ordenar/reino-lam-bida.html">Reino Lam Bida ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Um reino pequeno às margens do rio, cercado de campos verdes e plantações. As pessoas acenam, curiosas. Parece tranquilo demais para estar tão perto de tantos perigos.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: não aparece no seu lore. Defina quem governa e o que esconde.</li>
+<li>Fica entre o <a class="interno" href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo</a> e a <a class="interno" href="../ordenar/oeste-floresta-de-pinheiros.html">Oeste - Floresta de Pinheiros</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../ordenar/oeste-floresta-de-pinheiros.html">Oeste - Floresta de Pinheiros</a></li>
+<li><a class="interno" href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo</a></li>
+</ul></div></div><div class="no" style="left:-1582px;top:-1323px;width:400px;height:400px;border-color:#e9973f;"><div class="cab"><a href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa ↗</a></div><div class="conteudo"><p>Natureza da Bruxa Leal e Neutra<br />
+• Enigma da Bruxa - Memórias<br />
+• O último Apocalipse<br />
+• Ódio ao Velho<br />
+• Fenda das Sombras<br />
+• Conhecimento duvidoso oferecido em troca de algo que a Bruxa quer... ?<br />
+• Aliada ?</p>
+<p>A Bruxa sempre foi taxada como maligna pois de sua residência ja fazem heras que quando criaturas do mal aparecem nas Terras de Ooo aparecem próximos ou na Torre da Bruxa. Ela é mal compreendida</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="antigo-reino-de-comeraba/antiga-fortaleza-de-comeraba.html">Antiga Fortaleza de Comeraba</a></li>
+<li><a class="interno" href="lago-da-torre/bruxa-o-ultimo-apocalipse.html">Bruxa - O Ultimo Apocalipse</a></li>
+<li><a class="interno" href="../docs/documentos-possiveis.html">Documentos Possíveis</a></li>
+<li><a class="interno" href="lago-da-torre/enigma-da-bruxa.html">Enigma da Bruxa</a></li>
+<li><a class="interno" href="lago-da-torre/fenda-das-sombras.html">Fenda das Sombras</a></li>
+<li><a class="interno" href="lago-da-torre/forcas-do-mal.html">Forcas do Mal</a></li>
+<li><a class="interno" href="lago-da-torre/historia-da-bruxa.html">Historia da Bruxa</a></li>
+<li><a class="interno" href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+</ul></div></div><div class="no" style="left:-2202px;top:-1408px;width:480px;height:314px;border-color:#fb464c;"><div class="cab"><a href="lago-da-torre/bruxa-o-ultimo-apocalipse.html">Bruxa - O Ultimo Apocalipse ↗</a></div><div class="conteudo"><p>Bruxa - Eu sei o segredo do Velho, ele sempre esteve em busca de revelar os mistérios do mundo do passado. </p>
+<p>Ele acabou descobrindo o que poucos sabem... (que o mundo que existe , que vivemos, hoje é somente o que restou e renasceu das cinzas de todos os apocalipses que ja nos antecederam )<br />
+E assim, ele quer se tornar um Deus... e para isso ele almeja SER o último dos apocalipses, pois para virar um Deus é preciso se tornar o que acabou com todos os outros que ja existiram... <br />
+Ele não necessariamente quer a destruição e morte, mas a morte e destruição é uma meio para um fim desejado.</p>
+<p>Um Deus.</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="lago-da-torre/forcas-do-mal.html">Forcas do Mal</a></li>
+<li><a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a></li>
+</ul></div></div><div class="no" style="left:-2282px;top:-939px;width:395px;height:200px;border-color:#a882ff;"><div class="cab"><a href="lago-da-torre/forcas-do-mal.html">Forcas do Mal ↗</a></div><div class="conteudo"><h2>Para o mestre</h2>
+<ul>
+<li>Facções que ameaçam Ooo, nas suas anotações:</li>
+<li>Os Corvos Negros / Liga dos Ladrões, ligados à <a class="interno" href="antigo-reino-de-comeraba/cidade-dos-ladroes.html">Cidade dos Ladrões</a>.</li>
+<li>Ordem Satânica do Sacro Império: a sombra dentro da Igreja.</li>
+<li>Espíritos demoníacos das <a class="interno" href="montanhas-invernais/montanhas-invernais.html">Montanhas Invernais</a>.</li>
+<li>O ex-conselheiro do Rei, o Velho Mago: Azarion Thaumath, o Arcano Esquecido (ver <a class="interno" href="../docs/personagens-e-pdms.html">Personagens e PDMs</a>).</li>
+</ul>
+<h2>Anotações</h2>
+<ul>
+<li>
+<p>Os Corvos Negros/Liga dos Ladrões<br />
+    Plot no keep notes</p>
+</li>
+<li>
+<p>Ordem Satânica do Sacro Império</p>
+</li>
+<li>
+<p>Espíritos Demoníacos - Montanhas Invernais</p>
+</li>
+<li>O Ex concelheiro do Rei - Velho Mago</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="lago-da-torre/bruxa-o-ultimo-apocalipse.html">Bruxa - O Ultimo Apocalipse</a></li>
+<li><a class="interno" href="montanhas-invernais/montanhas-invernais.html">Montanhas Invernais</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/sacro-imperio.html">Sacro Imperio</a></li>
+<li><a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a></li>
+</ul></div></div><div class="no" style="left:-3043px;top:-1180px;width:313px;height:181px;border-color:#53dfdd;"><div class="cab"><a href="../ordenar/oeste-floresta-de-pinheiros.html">Oeste - Floresta de Pinheiros ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Do outro lado do continente, os pinheiros voltam, mais escuros e mais velhos que os de Komeku. As árvores aqui são marcadas com símbolos riscados a faca, avisos de uma língua que vocês não conhecem.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: liga a <a class="interno" href="antigo-reino-de-comeraba/antiga-fortaleza-de-comeraba.html">Antiga Fortaleza de Comeraba</a> ao <a class="interno" href="../ordenar/reino-lam-bida.html">Reino Lam Bida</a>.</li>
+<li>Os símbolos podem ser marcas de território de algum povo do oeste.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="antigo-reino-de-comeraba/antiga-fortaleza-de-comeraba.html">Antiga Fortaleza de Comeraba</a></li>
+<li><a class="interno" href="../ordenar/reino-lam-bida.html">Reino Lam Bida</a></li>
+</ul></div></div><div class="no" style="left:-1702px;top:1355px;width:640px;height:481px;border-color:#44cf6e;"><div class="cab"><a href="../ordenar/litu-ignas-reino-draconico.html">Litu Ignas - Reino Draconico ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O chão fica preto e rachado, e o ar treme de calor. No horizonte, fortalezas de basalto se erguem sobre rios de lava, e sombras aladas circulam os picos. Cada passo levanta cinza.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: Terras Ardentes, o reino dracônico no sudoeste ("fortalezas draconianas do Sudoeste", no Livro das Relíquias).</li>
+<li>O Bardo é draconato: o clã dele pode ser daqui (ver <a class="interno" href="../docs/lore-dimensoes-e-planos.html">Lore - Dimensões e Planos</a>).</li>
+<li>Faz fronteira com o <a class="interno" href="../ordenar/deserto-desolado.html">Deserto Desolado</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../ordenar/deserto-desolado.html">Deserto Desolado</a></li>
+<li><a class="interno" href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+</ul></div></div><div class="no" style="left:198px;top:1553px;width:480px;height:463px;border-color:#44cf6e;"><div class="cab"><a href="../ordenar/deserto-desolado.html">Deserto Desolado ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A areia não termina. O sol queima a nuca, a água acaba rápido, e as dunas mudam de lugar durante a noite. Ao longe, colunas de fumaça marcam acampamentos que vocês preferiam não encontrar.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Tribo de Orcs e Tribo de Lagartos.</li>
+<li>Komeku teve muitas guerras com o povo do deserto, ao oeste selvagem (ver <a class="interno" href="../docs/ideias-recentes.html">Ideias recentes</a>).</li>
+<li>Os clãs orcs do deserto aparecem no <a class="interno" href="../docs/livro-das-reliquias-de-ooo.html">Livro das Relíquias de Ooo</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>•Tribo de Orcs, e Tribo de Lagartos</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/floresta-de-pinheiros-noroeste.html">Floresta de Pinheiros - Noroeste</a></li>
+<li><a class="interno" href="../ordenar/litu-ignas-reino-draconico.html">Litu Ignas - Reino Draconico</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+</ul></div></div><div class="no" style="left:-2084px;top:-3070px;width:400px;height:400px;border-color:#44cf6e;"><div class="cab"><a href="antigo-reino-de-comeraba/cidade-dos-ladroes.html">Cidade dos Ladrões ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Na cidade, toda porta tem duas trancas e todo sorriso esconde uma intenção. Mercadores vendem coisas que claramente foram de outra pessoa. Um garoto esbarra em vocês e some na multidão. Só depois vocês percebem que a bolsa está mais leve.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Fica na região do Reino Comehaba.</li>
+<li>Base dos Corvos Negros / Liga dos Ladrões (ver <a class="interno" href="lago-da-torre/forcas-do-mal.html">Forcas do Mal</a>).</li>
+<li>Na Sessão 1 do canvas RPG CASAS, é uma das escolhas iniciais: gangue de humanos e o baú.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="antigo-reino-de-comeraba/antiga-fortaleza-de-comeraba.html">Antiga Fortaleza de Comeraba</a></li>
+<li><a class="interno" href="../docs/lore-terra-de-ooo.html">Lore - Terra de Ooo</a></li>
+<li><a class="interno" href="../docs/sessoes-e-narrativas.html">Sessões e Narrativas</a></li>
+<li><a class="interno" href="terras-doces/terras-doces-reino.html">Terras Doces - Reino</a></li>
+</ul></div></div><div class="no" style="left:-3280px;top:-3422px;width:640px;height:532px;border-color:#44cf6e;"><div class="cab"><a href="antigo-reino-de-comeraba/antiga-fortaleza-de-comeraba.html">Antiga Fortaleza de Comeraba ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+No alto de uma colina seca, as muralhas de uma fortaleza enorme ainda resistem ao tempo, de pedra cor de areia e arcos pontudos. Inscrições numa língua antiga cobrem os portões, e o vento quente que passa pelas frestas soa como uma reza.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: sede do antigo Reino Comehaba, que ensinou os Sagrados a ler e escrever (inspiração árabe e latina, pelas suas notas).</li>
+<li>Fica entre a <a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a> e a <a class="interno" href="../ordenar/oeste-floresta-de-pinheiros.html">Oeste - Floresta de Pinheiros</a>.</li>
+<li>A <a class="interno" href="antigo-reino-de-comeraba/cidade-dos-ladroes.html">Cidade dos Ladrões</a> cresceu à sombra da fortaleza.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="antigo-reino-de-comeraba/cidade-dos-ladroes.html">Cidade dos Ladrões</a></li>
+<li><a class="interno" href="../ordenar/oeste-floresta-de-pinheiros.html">Oeste - Floresta de Pinheiros</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+<li><a class="interno" href="lago-da-torre/torre-da-bruxa.html">Torre da Bruxa</a></li>
+</ul></div></div><div class="no" style="left:5270px;top:-2124px;width:293px;height:286px;border-color:#e0de71;"><div class="cab"><a href="../ordenar/desbloquear-viagem-rapida.html">Desbloquear - Viagem Rápida ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+No fundo do salão, um arco de obsidiana negra se ergue até o teto, cercado de cristais de fogo apagados. Um anão bate com o martelo na base e diz: "Funciona. Mas não de graça".</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Portais de obsidiana permitem viagem rápida. Precisam de vários cristais de fogo.</li>
+<li>O conhecimento original dos portais era de Komeku. Hoje os anões controlam o uso (ver <a class="interno" href="../docs/ideias-recentes.html">Ideias recentes</a>).</li>
+<li>Desbloquear exige cristais da <a class="interno" href="montanhas-marciais/mina-de-cristais-de-fogo.html">Mina de Cristais de fogo</a> ou um acordo com Greysunder.</li>
+</ul>
+<h2>Anotações</h2>
+<p>Portais de Obsidiana, vários critais de fogo</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a></li>
+</ul></div></div><div class="no" style="left:5461px;top:-2541px;width:340px;height:320px;border-color:#53dfdd;"><div class="cab"><a href="montanhas-marciais/mina-de-cristais-de-fogo.html">Mina de Cristais de fogo ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A entrada da mina brilha em laranja, como a boca de um forno. Lá dentro, as paredes são cravejadas de cristais vermelhos que pulsam devagar, como se respirassem. O calor é tanto que o suor seca antes de escorrer.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Os anões coletam cristais de fogo aqui há milênios. Eles são a matéria-prima dos portais de obsidiana.</li>
+<li>Foi essa riqueza que deu aos anões o monopólio dos portais (ver <a class="interno" href="../docs/ideias-recentes.html">Ideias recentes</a>).</li>
+<li>Perigo: <a class="interno" href="montanhas-marciais/criaturas-elementais.html">Criaturas Elementais</a>.</li>
+<li>Ligada a <a class="interno" href="../ordenar/desbloquear-viagem-rapida.html">Desbloquear - Viagem Rápida</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="montanhas-marciais/criaturas-elementais.html">Criaturas Elementais</a></li>
+<li><a class="interno" href="montanhas-marciais/monges-montanhas-marciais.html">Monges - Montanhas Marciais</a></li>
+<li><a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a></li>
+</ul></div></div><div class="no" style="left:1861px;top:-1780px;width:499px;height:164px;border-color:#53dfdd;"><div class="cab"><a href="../ordenar/trilha-ka-zana-s-i.html">Trilha - Ka Zana ↔ S.I. ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A estrada para o norte sobe aos poucos, e no horizonte começa a aparecer uma silhueta impossível: uma árvore tão alta que a copa some nas nuvens. Pelo caminho, marcos de pedra com símbolos da Igreja foram derrubados e cobertos de musgo. Ninguém parece se importar em levantá-los de novo.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>A relação entre os dois reinos é ruim desde a Era do Gelo.</li>
+<li>Os marcos derrubados são resquícios das tentativas do S.I. de levar sua fé pro território dos meio-animais. Nunca deu certo.</li>
+<li>Leva até a <a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div><div class="no" style="left:5563px;top:-3100px;width:280px;height:200px;border-color:#53dfdd;"><div class="cab"><a href="montanhas-marciais/realidade-se-revela.html">Realidade se Revela ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+No meio do ritual, os tambores param. A neve que cai do lado de fora para no ar. Na mente de cada um de vocês surgem imagens que não são suas: céus rachados, deuses caindo, o mundo terminando pela segunda vez.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Visões do Último Apocalipse / Segundo Ragnarok, recebidas no Mosteiro Principal.</li>
+<li>Mistérios da realidade reabordados: bom momento pra revelar parte da origem do universo (ver <a class="interno" href="../docs/lore-universo.html">Lore - Universo</a>).</li>
+<li>Ideal pro Monge, que foi criado ali.</li>
+</ul>
+<h2>Anotações</h2>
+<p>Último apocalipse<br />
+Mistérios da realidade reabordados</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="montanhas-marciais/monges-montanhas-marciais.html">Monges - Montanhas Marciais</a></li>
+<li><a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a></li>
+</ul></div></div><div class="no" style="left:6101px;top:-2340px;width:333px;height:239px;border-color:#53dfdd;"><div class="cab"><a href="montanhas-marciais/criaturas-elementais.html">Criaturas Elementais ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O calor da mina aumenta a cada passo. De repente, uma das pedras incandescentes da parede se solta, rola pelo chão e se levanta: um corpo de rocha derretida, com olhos de cristal vermelho.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: elementais de fogo nascidos dos cristais de fogo da <a class="interno" href="montanhas-marciais/mina-de-cristais-de-fogo.html">Mina de Cristais de fogo</a>.</li>
+<li>Quanto mais se extrai, mais eles aparecem.</li>
+<li>Os monges podem saber como acalmá-los (ver <a class="interno" href="montanhas-marciais/monges-montanhas-marciais.html">Monges - Montanhas Marciais</a>).</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="montanhas-marciais/mina-de-cristais-de-fogo.html">Mina de Cristais de fogo</a></li>
+<li><a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a></li>
+</ul></div></div><div class="no" style="left:3968px;top:-4280px;width:560px;height:520px;border-color:#44cf6e;"><div class="cab"><a href="../ordenar/waterseven.html">Waterseven ↗</a></div><div class="conteudo"><p>• Capital Waterseven<br />
+• Porto de Waterseven<br />
+• Marcado de Waterseven - Venda e Compras de Itens<br />
+• Comprar/Construir um barco<br />
+• Viajar para as Montanhas Invernais<br />
+• Investigação - Mercenários/Guilda dos Ladrões</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../docs/documentos-possiveis.html">Documentos Possíveis</a></li>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+<li><a class="interno" href="../docs/lore-terra-de-ooo.html">Lore - Terra de Ooo</a></li>
+<li><a class="interno" href="../docs/lore-water-seven.html">Lore - Water Seven</a></li>
+<li><a class="interno" href="montanhas-invernais/montanhas-invernais.html">Montanhas Invernais</a></li>
+<li><a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a></li>
+<li><a class="interno" href="oceano/subnautica-cidade-perdida.html">Subnautica - Cidade perdida</a></li>
+</ul></div></div><div class="no" style="left:1163px;top:-3941px;width:334px;height:281px;border-color:#53dfdd;"><div class="cab"><a href="regiao-do-sacro-imperio/verdadeira-historia-do-s-i.html">Verdadeira Historia do S.I. ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O ancião da tribo junta as mãos e fala devagar, como quem conta a mesma história há gerações: "Eles chegaram famintos, vindos do gelo. Não negamos comida porque éramos maus. O inverno que vinha era o pior que já vimos, e não havia o bastante pra todos. Dissemos que, se eram fortes, deveriam seguir para o sul, onde a terra é rica. Eles seguiram. Mas antes, na calada da noite, levaram nossos frutos".</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>É a versão da Tribo dos Zoo, contradizendo a história oficial do S.I.</li>
+<li>Estudiosos fora da influência dos escribas do Império confirmam essa versão.</li>
+<li>Revelar isso no S.I. é perigoso: é heresia.</li>
+<li>Ver <a class="interno" href="../docs/lore-ka-zana-tree.html">Lore - Ka Zana Tree</a> e <a class="interno" href="../docs/lore-sacro-imperio.html">Lore - Sacro Império</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>Ou ao menos por parte da Tribo da Ka Zana, historia contada por eles</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+<li><a class="interno" href="../ordenar/tribo.html">Tribo -</a></li>
+</ul></div></div><div class="no" style="left:1861px;top:-3320px;width:661px;height:640px;border-color:#44cf6e;"><div class="cab"><a href="planices/ka-zana-tree.html">Ka Zana Tree ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+No centro das Terras de Ooo, a árvore domina o céu. O tronco é tão largo que uma cidade inteira caberia ao redor dele, e a copa toca as nuvens, jogando uma sombra que leva horas para atravessar. Pontes de cipó e casas de madeira se espalham pelos galhos. Lá do alto, figuras meio humanas, meio animais, observam vocês chegarem: um homem-onça, uma mulher com feições de primata, um guarda de pele escamosa de crocodilo.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>A Tribo dos Zoo habita a árvore há milênios. É tão antiga quanto o S.I.</li>
+<li>Não documentam a história por escrito, como o Império faz. Tudo é oral.</li>
+<li>Conflitos antigos: Sacro Império (desde a Era do Gelo), Tribo Gélida ao norte, demônios.</li>
+<li>Valoriza força física e instinto animal (o oposto do Reino Gelado, que valoriza o espírito).</li>
+<li>Se o Velho atacar a árvore, a tribo convoca a <a class="interno" href="../ordenar/conferencia-dos-reis.html">Conferência dos <em>Reis</em></a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../ordenar/conferencia-dos-reis.html">Conferência dos <em>Reis</em></a></li>
+<li><a class="interno" href="../docs/lore-ka-zana-tree.html">Lore - Ka Zana Tree</a></li>
+<li><a class="interno" href="../docs/lore-reino-gelado.html">Lore - Reino Gelado</a></li>
+<li><a class="interno" href="../docs/lore-sacro-imperio.html">Lore - Sacro Império</a></li>
+<li><a class="interno" href="../ordenar/lore-amongus.html">Lore Amongus</a></li>
+<li><a class="interno" href="montanhas-invernais/montanhas-invernais.html">Montanhas Invernais</a></li>
+<li><a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a></li>
+<li><a class="interno" href="../ordenar/rio-central-de-ooo.html">Rio Central de Ooo</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/sacro-imperio.html">Sacro Imperio</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+<li><a class="interno" href="../ordenar/tribo.html">Tribo -</a></li>
+<li><a class="interno" href="../ordenar/trilha-ka-zana-s-i.html">Trilha - Ka Zana ↔ S.I.</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/verdadeira-historia-do-s-i.html">Verdadeira Historia do S.I.</a></li>
+<li><a class="interno" href="../ordenar/waterseven.html">Waterseven</a></li>
+</ul></div></div><div class="no" style="left:1563px;top:-3700px;width:414px;height:300px;border-color:#53dfdd;"><div class="cab"><a href="../ordenar/tribo.html">Tribo - ↗</a></div><div class="conteudo"><p>A tribo, povo, que vive na Ka Zana Tree tem costumes violentos, caso vocês cheguem la, a recepção não vai ser muito calorosa.</p>
+<p>Provavelmente serão presos por um tempo, alguns os guardas reconheceram Amongus.</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/verdadeira-historia-do-s-i.html">Verdadeira Historia do S.I.</a></li>
+</ul></div></div><div class="no" style="left:2423px;top:-3620px;width:561px;height:220px;border-color:#ffffff;"><div class="cab"><a href="../ordenar/lore-amongus.html">Lore Amongus ↗</a></div><div class="conteudo"><h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+</ul></div></div><div class="no" style="left:3983px;top:-3000px;width:360px;height:280px;border-color:#53dfdd;"><div class="cab"><a href="montanhas-marciais/biblioteca-ana.html">Biblioteca Ana ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Uma porta de pedra com runas gastas se abre para um salão onde o ar é seco e cheira a poeira de séculos. Os livros aqui não são de papel: são placas de metal gravadas, presas em argolas. Um anão de barba branca, tão velho que parece parte da estante, levanta os olhos e diz: "Ninguém vem aqui há muito tempo".</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Conhecimento perdido, livros muito, muito velhos.</li>
+<li>Greysunder registra a história entalhando nas paredes (o Salão de Urdanmir é uma crônica viva).</li>
+<li>Bom lugar pra pistas sobre o Milênio Perdido e as Armas Ancestrais (ver <a class="interno" href="../docs/livro-das-reliquias-de-ooo.html">Livro das Relíquias de Ooo</a>).</li>
+</ul>
+<h2>Anotações</h2>
+<p>Conhecimento perdido, livros muito muito velhos</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a></li>
+</ul></div></div><div class="no" style="left:4473px;top:-2618px;width:600px;height:556px;border-color:#44cf6e;"><div class="cab"><a href="montanhas-marciais/reino-anao.html">Reino Anão ↗</a></div><div class="conteudo"><p>• Capital do Reino<br />
+• Montanhas Anciãs<br />
+• Ferreiros e Forjas<br />
+• Mercado Anão<br />
+• Historia das Relíquias<br />
+• Topo das Montanhas - Monges anãos ( verdade sobre a realidade )<br />
+• Criar Equipamentos - Toque Anão<br />
+• Ilha no céu - Topo da Montanha Anciã<br />
+• Criaturas &amp; Elementais</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="montanhas-marciais/biblioteca-ana.html">Biblioteca Ana</a></li>
+<li><a class="interno" href="montanhas-marciais/criaturas-elementais.html">Criaturas Elementais</a></li>
+<li><a class="interno" href="../ordenar/desbloquear-viagem-rapida.html">Desbloquear - Viagem Rápida</a></li>
+<li><a class="interno" href="../docs/documentos-possiveis.html">Documentos Possíveis</a></li>
+<li><a class="interno" href="../docs/ideias-recentes.html">Ideias recentes</a></li>
+<li><a class="interno" href="../ordenar/ilha-no-ceu.html">Ilha no Céu</a></li>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+<li><a class="interno" href="../docs/lore-greysunder.html">Lore - Greysunder</a></li>
+<li><a class="interno" href="../docs/lore-sacro-imperio.html">Lore - Sacro Império</a></li>
+<li><a class="interno" href="../docs/lore-terra-de-ooo.html">Lore - Terra de Ooo</a></li>
+<li><a class="interno" href="montanhas-marciais/mina-de-cristais-de-fogo.html">Mina de Cristais de fogo</a></li>
+<li><a class="interno" href="montanhas-marciais/monges-montanhas-marciais.html">Monges - Montanhas Marciais</a></li>
+<li><a class="interno" href="montanhas-marciais/realidade-se-revela.html">Realidade se Revela</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/sacro-imperio.html">Sacro Imperio</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+<li><a class="interno" href="../ordenar/trilha-reino-anao-s-i.html">Trilha - Reino Anão ↔ S.I.</a></li>
+<li><a class="interno" href="../ordenar/waterseven.html">Waterseven</a></li>
+</ul></div></div><div class="no" style="left:5068px;top:-2900px;width:393px;height:260px;border-color:#53dfdd;"><div class="cab"><a href="montanhas-marciais/monges-montanhas-marciais.html">Monges - Montanhas Marciais ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A trilha é tão estreita que vocês andam em fila, com o penhasco de um lado e o vazio do outro. Lá no alto, mosteiros brotam das falésias como se fossem parte da rocha. O vento traz o som de tambores e de um canto grave, repetido sem pausa.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Não pertencem a nenhum reino. Buscam conexão com "O Pulso", a energia primordial do mundo.</li>
+<li>Lugares: Mosteiro Principal, Templo de Vhalkir (prova de três dias imóvel), Cume das Profecias.</li>
+<li>Facção radical: Os Devotos do Cume, que querem cobrir os reinos com frio eterno.</li>
+<li>Segredo: uma fenda pra outra dimensão escondida num dos templos mais antigos.</li>
+<li>Ver <a class="interno" href="../docs/lore-monasterios-das-montanhas-marciais.html">Lore - Monastérios das Montanhas Marciais</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../docs/lore-monasterios-das-montanhas-marciais.html">Lore - Monastérios das Montanhas Marciais</a></li>
+<li><a class="interno" href="montanhas-marciais/mina-de-cristais-de-fogo.html">Mina de Cristais de fogo</a></li>
+<li><a class="interno" href="montanhas-marciais/realidade-se-revela.html">Realidade se Revela</a></li>
+<li><a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a></li>
+</ul></div></div><div class="no" style="left:4930px;top:-3830px;width:340px;height:320px;border-color:#44cf6e;"><div class="cab"><a href="oceano/subnautica-cidade-perdida.html">Subnautica - Cidade perdida ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A luz some aos poucos conforme vocês descem. Então, no fundo, surgem formas retas demais para serem rochas: torres cobertas de corais, ruas de pedra onde peixes translúcidos nadam entre janelas vazias. Uma cidade inteira, dormindo debaixo do mar.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: ruína submersa perto de Water Seven, ligada aos mares inexplorados.</li>
+<li>Exige a <a class="interno" href="oceano/receita-subnautica.html">Receita Subnautica</a> pra respirar.</li>
+<li>Pode ser anterior ao Milênio Perdido, o que liga ao <a class="interno" href="../docs/livro-das-reliquias-de-ooo.html">Livro das Relíquias de Ooo</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../ordenar/waterseven.html">Waterseven</a></li>
+</ul></div></div><div class="no" style="left:2146px;top:-5360px;width:619px;height:580px;border-color:#44cf6e;"><div class="cab"><a href="montanhas-invernais/montanhas-invernais.html">Montanhas Invernais ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O vento corta como faca. As montanhas ao norte são brancas do pé ao cume, e o céu tem um tom de prata que nunca escurece de verdade. No horizonte, entre os glaciares, brilha a luz de lareiras: Frost Reach, a capital esculpida no próprio gelo.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Capital: Frost Reach, talhada em glaciares e cavernas. Lareiras encantadas queimam sem combustível.</li>
+<li>Governante: o Alto Guardião Hróthulf, o Guardião do Véu, ligado ao espírito de um antigo deus do inverno.</li>
+<li>Ganchos: <a class="interno" href="montanhas-invernais/encontro-com-a-tribo-gelida.html">Encontro com a Tribo Gelida</a>, <a class="interno" href="../ordenar/reliquia-da-coroa.html">Relíquia da Coroa</a>, espíritos demoníacos.</li>
+<li>Comércio com Water Seven: runas de proteção espiritual por especiarias.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Tribo Gelida<br />
+• Relíquia da Coroa <br />
+• Espíritos Demoníacos</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../docs/documentos-possiveis.html">Documentos Possíveis</a></li>
+<li><a class="interno" href="montanhas-invernais/encontro-com-a-tribo-gelida.html">Encontro com a Tribo Gelida</a></li>
+<li><a class="interno" href="lago-da-torre/forcas-do-mal.html">Forcas do Mal</a></li>
+<li><a class="interno" href="planices/ka-zana-tree.html">Ka Zana Tree</a></li>
+<li><a class="interno" href="../docs/lore-reino-gelado.html">Lore - Reino Gelado</a></li>
+<li><a class="interno" href="../docs/lore-terra-de-ooo.html">Lore - Terra de Ooo</a></li>
+<li><a class="interno" href="../ordenar/reliquia-da-coroa.html">Relíquia da Coroa</a></li>
+<li><a class="interno" href="../docs/sessoes-e-narrativas.html">Sessões e Narrativas</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+<li><a class="interno" href="../ordenar/waterseven.html">Waterseven</a></li>
+</ul></div></div><div class="no" style="left:1666px;top:-4560px;width:400px;height:240px;border-color:#53dfdd;"><div class="cab"><a href="montanhas-invernais/encontro-com-a-tribo-gelida.html">Encontro com a Tribo Gelida ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A nevasca para de repente, como se alguém tivesse fechado uma porta. No silêncio, vocês percebem que estão cercados: guerreiros envoltos em peles, com olhos que brilham num azul que não é humano. Atrás deles, a neve se move sozinha, formando a silhueta de um lobo gigante.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>São guerreiros do Reino Gelado. Alguns são fundidos com espíritos pelo ritual de Sinfjörðr.</li>
+<li>O lobo de neve indica um Vardrek, uma lenda viva totalmente fundida com um espírito.</li>
+<li>Eles caçam espíritos todo inverno, na Caçada Invernal. Podem achar que os players são espíritos.</li>
+<li>Ver <a class="interno" href="../docs/lore-reino-gelado.html">Lore - Reino Gelado</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="montanhas-invernais/montanhas-invernais.html">Montanhas Invernais</a></li>
+</ul></div></div><div class="no" style="left:1666px;top:-5720px;width:400px;height:290px;border-color:#53dfdd;"><div class="cab"><a href="../ordenar/reliquia-da-coroa.html">Relíquia da Coroa ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Dentro de uma caverna de gelo, presa num bloco transparente como vidro, repousa uma coroa de metal escuro. A neve ao redor não derrete, mas também não toca a coroa. Quem chega perto ouve um sussurro, numa língua antiga, chamando um nome que não é o seu.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Rascunho: uma relíquia no estilo do <a class="interno" href="../docs/livro-das-reliquias-de-ooo.html">Livro das Relíquias de Ooo</a>.</li>
+<li>Ideia: pertenceu a um antigo deus do inverno, o mesmo ligado ao Alto Guardião Hróthulf.</li>
+<li>Tirá-la do gelo pode libertar espíritos, ou provocar a Tribo Gélida.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../docs/livro-das-reliquias-de-ooo.html">Livro das Relíquias de Ooo</a></li>
+<li><a class="interno" href="montanhas-invernais/montanhas-invernais.html">Montanhas Invernais</a></li>
+</ul></div></div><div class="no" style="left:1552px;top:1844px;width:372px;height:296px;border-color:#e9973f;"><div class="cab"><a href="regiao-de-komeku/buraco-dos-goblins.html">Buraco dos Goblins ↗</a></div><div class="conteudo"><p>Local no coração da floresta de pinheiros, quase impossível de passar pela barreira de Névoa sem se perder. A única forma de passar pela barreira mágica é usar um goblin de refém, ou seguir um goblin em um momento quando a névoa esta mais fraca.</p>
+<p>Nesse coração existe um conjunto de cabanas improvisadas e um buraco de onde uma grande colônia de goblin vive, dizem que o Líder Goblin vive ali comandando seus lacaios para saquearem viajantes e cidades próximas e trazerem ouro para seu tesouro. As entranhas do buraco você encontrará o Líder Goblin.</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/floresta-de-pinheiros-noroeste.html">Floresta de Pinheiros - Noroeste</a></li>
+<li><a class="interno" href="regiao-de-komeku/quest-goblins-dos-pinheiros.html">Quest - Goblins dos Pinheiros</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="../decorrer/trilha-sacro-imperio.html">Trilha - Sacro Império</a></li>
+<li><a class="interno" href="../decorrer/trilha-sacro-imperio-komeku.html">Trilha - Sacro Império ↔ Komeku</a></li>
+</ul></div></div><div class="no" style="left:2389px;top:2120px;width:248px;height:125px;border-color:#a882ff;"><div class="cab"><a href="../ordenar/portal-de-obsidiana.html">Portal de Obsidiana ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Um arco de pedra negra e lisa, mais alto que dois homens, fica no canto da vila, cercado de mato. No topo, um encaixe vazio tem o formato exato de um cristal.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Precisa de 1 cristal de fogo pra funcionar.</li>
+<li>Os portais de obsidiana são conhecimento antigo de Komeku. Os anões controlam os cristais (ver <a class="interno" href="../ordenar/desbloquear-viagem-rapida.html">Desbloquear - Viagem Rápida</a>).</li>
+<li>Tessia aparece por aqui no <a class="interno" href="../cartas/next-act.html">Next Act</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• 1 cristal de fogo<br />
+• </p>
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="regiao-de-komeku/vila-mine-crafta.html">Vila Mine Crafta</a></li>
+</ul></div></div><div class="no" style="left:5278px;top:2747px;width:297px;height:297px;border-color:#44cf6e;"><div class="cab"><a href="oceano/dimensao-das-fadas.html">Dimensao das Fadas ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O ar muda de cheiro antes de qualquer outra coisa: flores que vocês nunca viram, mel, chuva. Depois vêm as cores, fortes demais, como uma pintura feita por alguém que nunca viu o mundo real. Luzes pequenas dançam entre as árvores e riem baixinho quando vocês olham.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Berço dos elfos. Tessia abriu um portal pra cá perto do Jardim da Realeza de Komeku (Sessão 0).</li>
+<li>Só o cetro da Tessia abre esse portal, ou um portal natural (há alguns no bosque de Evermeet).</li>
+<li>Ver <a class="interno" href="../docs/lore-dimensoes-e-planos.html">Lore - Dimensões e Planos</a> e <a class="interno" href="../ordenar/dominio-das-fadas.html">Domínio das Fadas</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<hr />
+<h1>Reino_Evermeet</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="oceano/evermeet.html">Evermeet</a></li>
+<li><a class="interno" href="../docs/lore-dimensoes-e-planos.html">Lore - Dimensões e Planos</a></li>
+</ul></div></div><div class="no" style="left:5718px;top:2400px;width:542px;height:495px;border-color:#44cf6e;"><div class="cab"><a href="oceano/evermeet.html">Evermeet ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A névoa sobre o mar se abre e revela uma ilha coberta por uma floresta tão densa que a luz do sol mal toca o chão. As árvores são torcidas e antigas, e a neblina rente ao solo parece respirar. Não há porto, nem estrada, nem placa. Só a sensação clara de que a floresta está decidindo se vai deixar vocês entrarem.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Os primeiros elfos despertaram aqui, vindos do plano das Fadas. O reino vive isolado do resto de Ooo.</li>
+<li>Bosque: Riacho de Galadhra (revela sentimentos verdadeiros), portais naturais, Guardião da Névoa.</li>
+<li>Distritos: Bairro do Vento (comércio), Arco Primavera (artes), Nimbos (nobreza e conselho), Raízes Fundas (subsolo).</li>
+<li>Ganchos pessoais pro Patrulheiro, Bardo, Monge e Clérigo em <a class="interno" href="../docs/lore-evermeet.html">Lore - Evermeet</a>.</li>
+<li>História: <a class="interno" href="../docs/evermeet-historia-e-fundacao.html">Evermeet - História e Fundação</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• História de UC<br />
+• Verdade Sobre o Reino Elfico</p>
+<hr />
+<h1>Reino_Evermeet</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="oceano/biblioteca-dos-elfos.html">Biblioteca dos Elfos</a></li>
+<li><a class="interno" href="oceano/dimensao-das-fadas.html">Dimensao das Fadas</a></li>
+<li><a class="interno" href="../docs/documentos-possiveis.html">Documentos Possíveis</a></li>
+<li><a class="interno" href="../docs/evermeet-historia-e-fundacao.html">Evermeet - História e Fundação</a></li>
+<li><a class="interno" href="../docs/ideias-recentes.html">Ideias recentes</a></li>
+<li><a class="interno" href="oceano/impulso-naval-vento-elfico.html">Impulso Naval - Vento Elfico</a></li>
+<li><a class="interno" href="../docs/livro-das-reliquias-de-ooo.html">Livro das Relíquias de Ooo</a></li>
+<li><a class="interno" href="../docs/lore-evermeet.html">Lore - Evermeet</a></li>
+<li><a class="interno" href="../docs/lore-terra-de-ooo.html">Lore - Terra de Ooo</a></li>
+<li><a class="interno" href="../docs/personagens-e-pdms.html">Personagens e PDMs</a></li>
+<li><a class="interno" href="../docs/pontos-de-interesse-noitosfera.html">Pontos de Interesse - Noitosfera</a></li>
+<li><a class="interno" href="oceano/receita-subnautica.html">Receita Subnautica</a></li>
+<li><a class="interno" href="../docs/sessoes-e-narrativas.html">Sessões e Narrativas</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+<li><a class="interno" href="oceano/travessia-naval.html">Travessia Naval</a></li>
+<li><a class="interno" href="../ordenar/tribo-de-insetos.html">Tribo de Insetos</a></li>
+</ul></div></div><div class="no" style="left:3553px;top:1662px;width:312px;height:236px;border-color:#53dfdd;"><div class="cab"><a href="regiao-de-komeku/porto-de-ko.html">Porto de Ko ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O porto é pequeno, mas movimentado: pescadores descarregando redes, gaivotas brigando por restos, um navio maior ancorado mais longe, com marinheiros consertando as velas.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Saída pro mar e pra <a class="interno" href="oceano/travessia-naval.html">Travessia Naval</a> até <a class="interno" href="oceano/evermeet.html">Evermeet</a>.</li>
+<li>Navios grandes de longa travessia costumam ser feitos em Water Seven.</li>
+</ul>
+<h2>Anotações</h2>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="oceano/travessia-naval.html">Travessia Naval</a></li>
+<li><a class="interno" href="regiao-de-komeku/vila-mine-crafta.html">Vila Mine Crafta</a></li>
+</ul></div></div><div class="no" style="left:5278px;top:1797px;width:225px;height:202px;border-color:#a882ff;"><div class="cab">Oceano Profundo</div><div class="conteudo"><span class="quebrado">nota não encontrada</span></div></div><div class="no" style="left:4360px;top:2120px;width:329px;height:197px;border-color:#53dfdd;"><div class="cab"><a href="oceano/travessia-naval.html">Travessia Naval ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O Porto de Ko fica pequeno atrás de vocês. Em poucas horas só existe mar em todas as direções, e o balanço do navio Aurora vira parte do corpo. À noite, a tripulação canta para espantar o silêncio, e o capitão olha para o leste, onde dizem que fica a ilha dos elfos.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Saída do <a class="interno" href="regiao-de-komeku/porto-de-ko.html">Porto de Ko</a> rumo a <a class="interno" href="oceano/evermeet.html">Evermeet</a>.</li>
+<li>Tripulação do navio Aurora e roteiro dia por dia em <a class="interno" href="../docs/sessoes-e-narrativas.html">Sessões e Narrativas</a>.</li>
+<li>Perigos do mar: criaturas colossais, tempestades, ilhas na névoa. O card Oceano Profundo do mapa não tem nota.</li>
+</ul>
+<h2>Anotações</h2>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="oceano/evermeet.html">Evermeet</a></li>
+<li><a class="interno" href="regiao-de-komeku/porto-de-ko.html">Porto de Ko</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+</ul></div></div><div class="no" style="left:2637px;top:2406px;width:331px;height:219px;border-color:#a882ff;"><div class="cab"><a href="regiao-de-komeku/igreja-crafta.html">Igreja Crafta ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A igreja da vila é pequena, de pedra clara, com um sino rachado. Lá dentro, bancos de madeira gastos e, nos fundos, uma estante com livros velhos que o padre jura que ninguém lê.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Missa e uma biblioteca pequena: livros obsoletos e histórias da vila.</li>
+<li>Ligação natural com o Sacro Império (Padre Johan pede escolta até lá em <a class="interno" href="../docs/quest-escolta-de-carga.html">Quest - Escolta de Carga</a>).</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Missa<br />
+• Biblioteca Pequena - Livros obsoletos e velhos, histórias da Vila tbm</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="regiao-de-komeku/vila-mine-crafta.html">Vila Mine Crafta</a></li>
+</ul></div></div><div class="no" style="left:2297px;top:2247px;width:308px;height:213px;border-color:#a882ff;"><div class="cab"><a href="regiao-de-komeku/taberna.html">Taberna ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O calor da lareira bate no rosto assim que a porta abre. O lugar é barulhento: mesas cheias, canecas batendo, alguém desafinando uma canção. Atrás do balcão, um homem grande enxuga copos e acompanha cada cliente com o olhar. Na parede, um quadro de cortiça está coberto de papéis pregados com faca.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Taberna do Jake (com Charlie).</li>
+<li>O quadro de quests é a forma mais fácil de entregar ganchos (ver <a class="interno" href="regiao-de-komeku/quest-goblins-dos-pinheiros.html">Quest - Goblins dos Pinheiros</a>).</li>
+<li>Jake perde o General Muralha na Sessão 3 (ver <a class="interno" href="../docs/sessao-3-o-buraco-e-mais-em-baixo.html">Sessão 3 - O Buraco é mais em baixo</a>).</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Taberna - Jake e Charlie<br />
+• Bar e Mesas<br />
+• Quadro de Quests</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="regiao-de-komeku/vila-mine-crafta.html">Vila Mine Crafta</a></li>
+</ul></div></div><div class="no" style="left:1434px;top:881px;width:410px;height:239px;border-color:#44cf6e;"><div class="cab"><a href="regiao-de-komeku/floresta-de-pinheiros-noroeste.html">Floresta de Pinheiros - Noroeste ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Os pinheiros fecham o céu e o chão vira um tapete macio de folhas secas. O silêncio é estranho: nenhum pássaro canta. Lá na frente, pegadas grandes de lobo cruzam a trilha, e mais adiante um cheiro azedo de fumaça e carne podre denuncia algo pior.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Quests: <a class="interno" href="regiao-de-komeku/quest-lobo-albino.html">Quest - Lobo Albino</a> e <a class="interno" href="regiao-de-komeku/quest-goblins-dos-pinheiros.html">Quest - Goblins dos Pinheiros</a>.</li>
+<li>O <a class="interno" href="regiao-de-komeku/buraco-dos-goblins.html">Buraco dos Goblins</a> fica aqui.</li>
+<li>Fica no caminho entre Komeku e o Sacro Império.</li>
+<li>Outline choice: deixe os players escolherem qual ameaça investigar primeiro.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Quest - Lobos<br />
+• Buraco dos Goblins<br />
+• Outline Choice</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/buraco-dos-goblins.html">Buraco dos Goblins</a></li>
+<li><a class="interno" href="../ordenar/deserto-desolado.html">Deserto Desolado</a></li>
+<li><a class="interno" href="regiao-de-komeku/quest-goblins-dos-pinheiros.html">Quest - Goblins dos Pinheiros</a></li>
+<li><a class="interno" href="regiao-de-komeku/quest-lobo-albino.html">Quest - Lobo Albino</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="../decorrer/trilha-sacro-imperio-komeku.html">Trilha - Sacro Império ↔ Komeku</a></li>
+</ul></div></div><div class="no" style="left:6380px;top:2400px;width:400px;height:400px;"><div class="cab"><a href="rpg-casas-canvas.html">RPG CASAS ↗</a></div><div class="conteudo"><p>Abrir o canvas</p></div></div><div class="no" style="left:1844px;top:1298px;width:352px;height:233px;border-color:#e9973f;"><div class="cab"><a href="regiao-de-komeku/quest-goblins-dos-pinheiros.html">Quest - Goblins dos Pinheiros ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O papel pregado no quadro está manchado de terra: "Recompensa. Tragam 12 cabeças de goblin da Floresta de Pinheiros. Pagamento na entrega".</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Objetivo: matar e trazer 12 cabeças de goblins.</li>
+<li>Os goblins vêm do <a class="interno" href="regiao-de-komeku/buraco-dos-goblins.html">Buraco dos Goblins</a>.</li>
+<li>Um Goblin Ko aparece nos seus PDMs: dá pra complicar a quest se ele for pacífico (ver <a class="interno" href="../docs/personagens-e-pdms.html">Personagens e PDMs</a>).</li>
+</ul>
+<h2>Anotações</h2>
+<p>Matar e trazer 12 cabeças de Goblins da Floresta de pinheiros</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/buraco-dos-goblins.html">Buraco dos Goblins</a></li>
+<li><a class="interno" href="regiao-de-komeku/floresta-de-pinheiros-noroeste.html">Floresta de Pinheiros - Noroeste</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+</ul></div></div><div class="no" style="left:1271px;top:1241px;width:467px;height:346px;border-color:#e9973f;"><div class="cab"><a href="regiao-de-komeku/quest-lobo-albino.html">Quest - Lobo Albino ↗</a></div><div class="conteudo"><p>Lutar contra uma alcateia de lobos e decidir de mata ou não o Lobo Albino.</p>
+<p><strong>Matar</strong> - Itens raros do Lobo Albino</p>
+<p><strong>Viver</strong> - Ganha Laço com o Lobo Albino + Segurança na floresta de Pinheiros pelos lobos</p>
+<p>• Falar com o Vizi Nho</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/floresta-de-pinheiros-noroeste.html">Floresta de Pinheiros - Noroeste</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+</ul></div></div><div class="no" style="left:2637px;top:1241px;width:520px;height:500px;border-color:#44cf6e;"><div class="cab"><a href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku ↗</a></div><div class="conteudo"><ul>
+<li>Capital de Ko</li>
+<li>Portal Obsidiana - Jardim</li>
+<li>Mercado de Ko</li>
+<li>Porto de Ko</li>
+<li>Vila Mine Crafta</li>
+<li>Floresta de Pinheiros - Noroeste</li>
+<li>Mina de Ko Nordeste</li>
+<li>Trilha Norte - Sacro Império </li>
+<li>Outline Choice</li>
+</ul>
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/alojamentos.html">Alojamentos</a></li>
+<li><a class="interno" href="regiao-de-komeku/buraco-dos-goblins.html">Buraco dos Goblins</a></li>
+<li><a class="interno" href="regiao-de-komeku/caverna-antiga.html">Caverna Antiga</a></li>
+<li><a class="interno" href="regiao-de-komeku/cavernas.html">Cavernas</a></li>
+<li><a class="interno" href="../docs/documentos-possiveis.html">Documentos Possíveis</a></li>
+<li><a class="interno" href="regiao-de-komeku/floresta-de-pinheiros-noroeste.html">Floresta de Pinheiros - Noroeste</a></li>
+<li><a class="interno" href="../docs/ideias-recentes.html">Ideias recentes</a></li>
+<li><a class="interno" href="regiao-de-komeku/igreja-crafta.html">Igreja Crafta</a></li>
+<li><a class="interno" href="../docs/livro-das-reliquias-de-ooo.html">Livro das Relíquias de Ooo</a></li>
+<li><a class="interno" href="../docs/lore-komeku.html">Lore - Komeku</a></li>
+<li><a class="interno" href="../docs/lore-sacro-imperio.html">Lore - Sacro Império</a></li>
+<li><a class="interno" href="../docs/lore-terra-de-ooo.html">Lore - Terra de Ooo</a></li>
+<li><a class="interno" href="regiao-de-komeku/minas-de-ko.html">Minas de Ko</a></li>
+<li><a class="interno" href="../docs/personagens-e-pdms.html">Personagens e PDMs</a></li>
+<li><a class="interno" href="../ordenar/portal-de-obsidiana.html">Portal de Obsidiana</a></li>
+<li><a class="interno" href="regiao-de-komeku/porto-de-ko.html">Porto de Ko</a></li>
+<li><a class="interno" href="../ordenar/poco.html">Poço</a></li>
+<li><a class="interno" href="../ordenar/primeira-dungeon.html">Primeira Dungeon</a></li>
+<li><a class="interno" href="regiao-de-komeku/quest-goblins-dos-pinheiros.html">Quest - Goblins dos Pinheiros</a></li>
+<li><a class="interno" href="regiao-de-komeku/quest-lobo-albino.html">Quest - Lobo Albino</a></li>
+<li><a class="interno" href="regiao-de-komeku/ruinas-da-guerra.html">Ruinas da Guerra</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/sacro-imperio.html">Sacro Imperio</a></li>
+<li><a class="interno" href="../docs/sessoes-e-narrativas.html">Sessões e Narrativas</a></li>
+<li><a class="interno" href="regiao-de-komeku/taberna.html">Taberna</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+<li><a class="interno" href="oceano/travessia-naval.html">Travessia Naval</a></li>
+<li><a class="interno" href="../decorrer/trilha-sacro-imperio-komeku.html">Trilha - Sacro Império ↔ Komeku</a></li>
+<li><a class="interno" href="regiao-de-komeku/underground.html">Underground</a></li>
+<li><a class="interno" href="regiao-de-komeku/vila-mine-crafta.html">Vila Mine Crafta</a></li>
+</ul></div></div><div class="no" style="left:3979px;top:348px;width:433px;height:283px;border-color:#a882ff;"><div class="cab"><a href="regiao-de-komeku/caverna-antiga.html">Caverna Antiga ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+No fim da escadaria, o tempo parece outro. A caverna é enorme e silenciosa, e no centro há fileiras de esqueletos de orcs de pé, ainda segurando armas. Quando a tocha de vocês ilumina o primeiro, os olhos vazios se acendem.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Batalha: Javatos infectados e esqueletos de Orc Superior.</li>
+<li>Clímax da <a class="interno" href="../ordenar/primeira-dungeon.html">Primeira Dungeon</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Batalha - Javatos (javali com Ratos) Infectados<br />
+• Batalha - Esqueletos de Orc Superior<br />
+•</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../ordenar/primeira-dungeon.html">Primeira Dungeon</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+</ul></div></div><div class="no" style="left:3064px;top:2485px;width:253px;height:140px;border-color:#a882ff;"><div class="cab"><a href="../ordenar/poco.html">Poço ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+No centro da vila, um poço de pedra coberto de musgo. Ao lado, uma banca improvisada com um toldo listrado, onde um mercador sorridente acena para cada pessoa que passa.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>O poço e a banca do Vizinho, o mercador da vila (ver <a class="interno" href="../docs/personagens-e-pdms.html">Personagens e PDMs</a>).</li>
+<li>Bom lugar pra comprar itens básicos e ouvir boatos.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Poço<br />
+• Estande do Vizi Nho</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="regiao-de-komeku/vila-mine-crafta.html">Vila Mine Crafta</a></li>
+</ul></div></div><div class="no" style="left:3084px;top:2245px;width:300px;height:174px;border-color:#a882ff;"><div class="cab"><a href="regiao-de-komeku/alojamentos.html">Alojamentos ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Ao lado do moinho, um casarão comprido oferece camas de palha limpa e um prato quente por poucas moedas. Do estábulo vem o cheiro de feno e o relincho dos cavalos.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Moinho de vento, alojamento para viajantes, estábulos.</li>
+<li>Lugar pra descanso longo e pra comprar ou alugar montarias.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Moinho de Vento<br />
+• Alojamento para viajantes<br />
+• Estábulos de Cavalos</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="regiao-de-komeku/vila-mine-crafta.html">Vila Mine Crafta</a></li>
+</ul></div></div><div class="no" style="left:3999px;top:800px;width:393px;height:218px;border-color:#a882ff;"><div class="cab"><a href="regiao-de-komeku/cavernas.html">Cavernas ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O túnel se alarga numa caverna cheia de ossos roídos. Um guincho ecoa, depois outro: criaturas do tamanho de javalis, com focinhos de rato, saem das sombras.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Batalha: Javatos (javali com ratos).</li>
+<li>Santuário de um Orc Superior.</li>
+<li>Escadaria longa com lapso temporal, que leva à <a class="interno" href="regiao-de-komeku/caverna-antiga.html">Caverna Antiga</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Batalha - Javatos (javali com Ratos)<br />
+• Santuário Orc Superior<br />
+• Escadaria Longa - Lapso Temporal<br />
+• </p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../ordenar/primeira-dungeon.html">Primeira Dungeon</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+</ul></div></div><div class="no" style="left:3399px;top:613px;width:381px;height:246px;border-color:#a882ff;"><div class="cab"><a href="../ordenar/primeira-dungeon.html">Primeira Dungeon ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Debaixo das ruínas, uma escadaria desce na escuridão. O ar é úmido e cheira a terra e a algo morto há muito tempo. As paredes têm entalhes orcs, e quanto mais vocês descem, mais longa a escada parece ficar.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Estrutura: <a class="interno" href="regiao-de-komeku/cavernas.html">Cavernas</a>, santuário de um Orc Superior, escadaria longa com lapso temporal, <a class="interno" href="regiao-de-komeku/caverna-antiga.html">Caverna Antiga</a>.</li>
+<li>Fica sob as <a class="interno" href="regiao-de-komeku/ruinas-da-guerra.html">Ruinas da Guerra</a>.</li>
+<li>Komeku tem dungeons de orcs ao redor, construídas durante a guerra (ver <a class="interno" href="../docs/lore-komeku.html">Lore - Komeku</a>).</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Cavernas <br />
+• Santuário de um Orc Superior<br />
+• Escadaria longa - Lapso Temporal<br />
+• Caverna Antiga</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/caverna-antiga.html">Caverna Antiga</a></li>
+<li><a class="interno" href="regiao-de-komeku/cavernas.html">Cavernas</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="regiao-de-komeku/ruinas-da-guerra.html">Ruinas da Guerra</a></li>
+</ul></div></div><div class="no" style="left:3401px;top:1259px;width:256px;height:205px;border-color:#53dfdd;"><div class="cab"><a href="regiao-de-komeku/minas-de-ko.html">Minas de Ko ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A entrada da mina é um buraco escuro na encosta, sustentado por vigas de madeira velhas. Um carrinho de minério tombado bloqueia metade do caminho, e de dentro vem um som abafado de picaretas que ninguém deveria estar usando.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Cavernas e minas. Possível dungeon simples.</li>
+<li>Marie, a Mineradora, é um bom contato (ver <a class="interno" href="../docs/personagens-e-pdms.html">Personagens e PDMs</a>).</li>
+<li>Outline choice: os players decidem se vale entrar.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Cavernas Minas<br />
+• Possível Dungeon Simples<br />
+• Outline Choice</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+</ul></div></div><div class="no" style="left:4085px;top:706px;width:221px;height:60px;border-color:#53dfdd;"><div class="conteudo"><p><strong>Escadaria Longa</strong></p></div></div><div class="no" style="left:2839px;top:132px;width:322px;height:216px;border-color:#a882ff;"><div class="cab"><a href="regiao-do-sacro-imperio/primeira-noite.html">Primeira Noite ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Vocês conseguem um teto na periferia, um quarto apertado que cheira a mofo. O cansaço vence rápido. Mas o sono não é tranquilo: cada um de vocês sonha com um lugar que nunca viu, com a voz de um velho repetindo um nome que vocês não conseguem guardar. Quando acordam, suados, todos se lembram do mesmo detalhe.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>A Maldição da Memória do Velho dá pesadelos a todos os players nesta noite.</li>
+<li>O Velho é o antigo conselheiro do Rei de Ko, Azarion Thaumath, hoje Nyx'thar, o Arcano Esquecido (ver <a class="interno" href="../docs/personagens-e-pdms.html">Personagens e PDMs</a>).</li>
+<li>Use o sonho pra plantar uma pista que só faz sentido mais tarde, na <a class="interno" href="regiao-do-sacro-imperio/biblioteca-sagrada.html">Biblioteca Sagrada</a> ou na Noitosfera.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Maldição da Memória do Velho faz todos os players terem pesadelos<br />
+• Periferia da Cidade Pobre</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/periferia.html">Periferia</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div><div class="no" style="left:723px;top:-1420px;width:326px;height:240px;border-color:#53dfdd;"><div class="cab"><a href="regiao-do-sacro-imperio/enigma-xadrez-sombras.html">Enigma Xadrez - Sombras ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Um tabuleiro de xadrez ocupa o chão inteiro da sala, com casas pretas e brancas do tamanho de um homem. As peças de pedra estão no meio de uma partida. Quando vocês pisam no tabuleiro, as sombras das peças pretas se esticam pelas paredes e começam a se mover sozinhas.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>O lado preto representa o "Anti-Cristo" das suas anotações: a sombra que ameaça a Igreja.</li>
+<li>Os players jogam com as brancas e precisam dar xeque-mate em poucos lances. Quem pisa numa casa atacada sofre dano psíquico.</li>
+<li>Gancho: as sombras se movem do jeito da Noitosfera. Alguém dentro da Igreja já teve contato com o plano das sombras (ver <a class="interno" href="lago-da-torre/forcas-do-mal.html">Forcas do Mal</a>).</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/biblioteca-sagrada.html">Biblioteca Sagrada</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div><div class="no" style="left:723px;top:-1032px;width:326px;height:222px;border-color:#53dfdd;"><div class="cab"><a href="regiao-do-sacro-imperio/enigma-hanoy.html">Enigma Hanoy ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+No fim de um corredor esquecido, três pilares de pedra saem do chão. No primeiro, sete discos de bronze estão empilhados do maior para o menor. Uma inscrição em latim antigo, gravada na base, diz: "O conhecimento se move devagar, e nunca o maior sobre o menor".</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Torre de Hanói: mover os discos para o terceiro pilar, um por vez, nunca um maior sobre um menor.</li>
+<li>Com 7 discos são 127 movimentos. Pra mesa, reduza pra 3 ou 4 discos, ou deixe resolver com um teste de Inteligência e uma explicação do player.</li>
+<li>Ao terminar, uma estante gira e revela a seção restrita da <a class="interno" href="regiao-do-sacro-imperio/biblioteca-sagrada.html">Biblioteca Sagrada</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/biblioteca-sagrada.html">Biblioteca Sagrada</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div><div class="no" style="left:1647px;top:-833px;width:680px;height:517px;border-color:#44cf6e;"><div class="cab"><a href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A estrada termina diante de uma muralha tão antiga que a pedra parece ter crescido do chão. Do lado de fora, casebres de madeira se amontoam uns sobre os outros, e crianças descalças param de brincar para olhar vocês passarem. Além do primeiro portão, uma segunda muralha guarda os bairros nobres, e acima de tudo se ergue o castelo onde, dizem, fica a biblioteca "onde todo o conhecimento descansa". Sinos tocam em algum lugar. Quase todos que cruzam com vocês são baixos, anões e halflings em sua maioria, e muitos usam o símbolo da Igreja no peito.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Teocracia: o imperador é também o Papa. Abaixo dele vêm os bispos, depois os padres.</li>
+<li>Três camadas: nobreza no anel central, classe média no anel intermediário, pobres fora das muralhas (<a class="interno" href="regiao-do-sacro-imperio/periferia.html">Periferia</a>).</li>
+<li>A história oficial conta que a Ka Zana Tree negou comida aos Sagrados. Estudiosos independentes dizem que é mentira (ver <a class="interno" href="regiao-do-sacro-imperio/verdadeira-historia-do-s-i.html">Verdadeira Historia do S.I.</a>).</li>
+<li>Greysunder nunca perdoou as cruzadas do S.I. Komeku perdoou em troca de apoio na Guerra dos Orcs Superiores. Bom atrito pra NPCs anões.</li>
+<li>Detalhes: <a class="interno" href="../docs/lore-sacro-imperio.html">Lore - Sacro Império</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/biblioteca-sagrada.html">Biblioteca Sagrada</a></li>
+<li><a class="interno" href="../docs/carta-ao-templario-verissimo-kogus.html">Carta ao Templário Veríssimo Kogus</a></li>
+<li><a class="interno" href="antigo-reino-de-comeraba/corrida-da-trapaca.html">Corrida da Trapaça</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/enigma-hanoy.html">Enigma Hanoy</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/enigma-xadrez-sombras.html">Enigma Xadrez - Sombras</a></li>
+<li><a class="interno" href="../ordenar/livros-de-magias.html">Livros de Magias</a></li>
+<li><a class="interno" href="../docs/lore-sacro-imperio.html">Lore - Sacro Império</a></li>
+<li><a class="interno" href="../ordenar/lore-enrabitus.html">Lore Enrabitus</a></li>
+<li><a class="interno" href="../ordenar/lore-p-k.html">Lore P.K.</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/periferia.html">Periferia</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/primeira-noite.html">Primeira Noite</a></li>
+<li><a class="interno" href="../docs/quest-escolta-de-carga.html">Quest - Escolta de Carga</a></li>
+<li><a class="interno" href="../terra-de-ooo.html">Terra de Ooo</a></li>
+<li><a class="interno" href="../ordenar/trilha-ka-zana-s-i.html">Trilha - Ka Zana ↔ S.I.</a></li>
+<li><a class="interno" href="../ordenar/trilha-reino-anao-s-i.html">Trilha - Reino Anão ↔ S.I.</a></li>
+<li><a class="interno" href="../decorrer/trilha-sacro-imperio-komeku.html">Trilha - Sacro Império ↔ Komeku</a></li>
+<li><a class="interno" href="../ordenar/trilha-oeste-rio.html">Trilha Oeste - Rio</a></li>
+</ul></div></div><div class="no" style="left:1796px;top:349px;width:600px;height:203px;border-color:#a882ff;"><div class="cab"><a href="../decorrer/trilha-sacro-imperio-komeku.html">Trilha - Sacro Império ↔ Komeku ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A estrada que liga Komeku ao Sacro Império é a mais movimentada de Ooo: carroças de mercadores, peregrinos e patrulhas de templários dividem o caminho. Mas no meio da viagem a paisagem muda. A floresta de pinheiros fecha dos dois lados, e logo depois aparecem as ruínas cobertas de mato da guerra contra os orcs.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Antes de sair, faça a análise da travessia: meio de transporte, quantos vão, quanto tempo, qual objetivo.</li>
+<li>No caminho: <a class="interno" href="regiao-de-komeku/floresta-de-pinheiros-noroeste.html">Floresta de Pinheiros - Noroeste</a>, <a class="interno" href="regiao-de-komeku/ruinas-da-guerra.html">Ruinas da Guerra</a>, a quest dos lobos e o <a class="interno" href="regiao-de-komeku/buraco-dos-goblins.html">Buraco dos Goblins</a>.</li>
+<li>O S.I. sempre lucrou por ser ponto de passagem até Komeku (ver <a class="interno" href="../docs/ideias-recentes.html">Ideias recentes</a>).</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Analise da Travessia (Meio, como, tempo)<br />
+• Floresta de Pinheiros<br />
+• Ruínas da Guerra<br />
+• Quest - Lobos<br />
+• Buraco dos Goblins</p>
+<hr />
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/buraco-dos-goblins.html">Buraco dos Goblins</a></li>
+<li><a class="interno" href="regiao-de-komeku/floresta-de-pinheiros-noroeste.html">Floresta de Pinheiros - Noroeste</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="regiao-de-komeku/ruinas-da-guerra.html">Ruinas da Guerra</a></li>
+</ul></div></div><div class="no" style="left:2710px;top:1885px;width:374px;height:269px;border-color:#a882ff;"><div class="cab"><a href="regiao-de-komeku/vila-mine-crafta.html">Vila Mine Crafta ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A vila aparece no fim da estrada: casas de madeira com telhados tortos, um moinho girando devagar, fumaça subindo da chaminé da taverna. No centro, perto de um poço de pedra, crianças correm em volta de um arco escuro coberto de musgo que ninguém parece notar. Do porto, um sino anuncia a chegada de um barco.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Ponto de partida da campanha, na região de Komeku.</li>
+<li>Locais: <a class="interno" href="regiao-de-komeku/taberna.html">Taberna</a> do Jake, <a class="interno" href="regiao-de-komeku/alojamentos.html">Alojamentos</a> e estábulos, <a class="interno" href="../ordenar/poco.html">Poço</a>, <a class="interno" href="regiao-de-komeku/igreja-crafta.html">Igreja Crafta</a>, <a class="interno" href="../ordenar/portal-de-obsidiana.html">Portal de Obsidiana</a>, <a class="interno" href="regiao-de-komeku/porto-de-ko.html">Porto de Ko</a>.</li>
+<li>Moradores (Leopoldo, Jake, Joshua, Jeff, Marie, Charlie e outros) em <a class="interno" href="../docs/personagens-e-pdms.html">Personagens e PDMs</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Taberna (Solu)- Jake<br />
+• Alojamentos - Estábulos<br />
+• Poço<br />
+• Igreja - Pequena Biblioteca<br />
+• Portal de Obsidiana - Crafta<br />
+• Porto de Ko<br />
+• Outline Choice</p>
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-de-komeku/alojamentos.html">Alojamentos</a></li>
+<li><a class="interno" href="regiao-de-komeku/igreja-crafta.html">Igreja Crafta</a></li>
+<li><a class="interno" href="../docs/lore-komeku.html">Lore - Komeku</a></li>
+<li><a class="interno" href="../cartas/next-act.html">Next Act</a></li>
+<li><a class="interno" href="../docs/personagens-e-pdms.html">Personagens e PDMs</a></li>
+<li><a class="interno" href="../ordenar/portal-de-obsidiana.html">Portal de Obsidiana</a></li>
+<li><a class="interno" href="regiao-de-komeku/porto-de-ko.html">Porto de Ko</a></li>
+<li><a class="interno" href="../ordenar/poco.html">Poço</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="../docs/sessao-3-o-buraco-e-mais-em-baixo.html">Sessão 3 - O Buraco é mais em baixo</a></li>
+<li><a class="interno" href="../docs/sessoes-e-narrativas.html">Sessões e Narrativas</a></li>
+<li><a class="interno" href="regiao-de-komeku/taberna.html">Taberna</a></li>
+</ul></div></div><div class="no" style="left:2837px;top:552px;width:422px;height:329px;border-color:#e9973f;"><div class="cab"><a href="regiao-de-komeku/ruinas-da-guerra.html">Ruinas da Guerra ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Entre o mato alto surgem colunas quebradas e muros enegrecidos pelo fogo. Lâminas enferrujadas ainda estão presas no chão. O ar aqui é estranho: por um instante, vocês ouvem gritos e metal batendo, e então tudo some, como se o tempo tivesse piscado.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Ruínas da Guerra dos Orcs Superiores, em que S.I. e Greysunder ajudaram Komeku.</li>
+<li>Lapsos de tempo: ecos da batalha aparecem e somem.</li>
+<li>Ataque goblin e investigação. Daqui se chega à <a class="interno" href="../ordenar/primeira-dungeon.html">Primeira Dungeon</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Ruínas dos Orcs<br />
+• Primeira Dungeon <br />
+• Ataque Goblin<br />
+• Lapsos de Tempo<br />
+• Investigação</p>
+<hr />
+<h1>Reino_komeku</h1>
+<h1>Novos_Caminhos_RPG</h1>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../ordenar/primeira-dungeon.html">Primeira Dungeon</a></li>
+<li><a class="interno" href="regiao-de-komeku/reino-de-komeku.html">Reino de Komeku</a></li>
+<li><a class="interno" href="../decorrer/trilha-sacro-imperio.html">Trilha - Sacro Império</a></li>
+<li><a class="interno" href="../decorrer/trilha-sacro-imperio-komeku.html">Trilha - Sacro Império ↔ Komeku</a></li>
+</ul></div></div><div class="no" style="left:3439px;top:1128px;width:250px;height:60px;border-color:#53dfdd;"><div class="conteudo"><p><strong>Investigação</strong></p></div></div><div class="no" style="left:2529px;top:-1136px;width:561px;height:259px;border-color:#ffffff;"><div class="cab"><a href="../ordenar/lore-p-k.html">Lore P.K. ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+O templário Veríssimo Kogus carrega uma carta selada com o brasão da Santa Sé. Ele a lê toda noite, à luz da fogueira, como quem reza.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>A carta muda a missão de P.K.: em vez de destruir o artefato das sombras, ele deve levá-lo até os portões da Santa Sé.</li>
+<li>Pergunta em aberto pra você: o que a Igreja quer com um objeto da Noitosfera?</li>
+<li>Texto completo: <a class="interno" href="../docs/carta-ao-templario-verissimo-kogus.html">Carta ao Templário Veríssimo Kogus</a>.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="../docs/carta-ao-templario-verissimo-kogus.html">Carta ao Templário Veríssimo Kogus</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div><div class="no" style="left:3459px;top:-810px;width:516px;height:178px;border-color:#53dfdd;"><div class="cab"><a href="../ordenar/trilha-reino-anao-s-i.html">Trilha - Reino Anão ↔ S.I. ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+A trilha para o leste atravessa uma floresta de carvalhos tão velhos que os troncos parecem torres. Aos poucos o terreno sobe e as primeiras montanhas aparecem. Numa clareira, vocês encontram uma placa anã antiga, rachada ao meio, com uma frase em anão: "Lembrem das cruzadas".</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Greysunder nunca esqueceu as cruzadas que o S.I. tentou contra eles.</li>
+<li>Anões que cruzam essa trilha desconfiam de quem vem do Império.</li>
+<li>Espaço pra uma quest na Floresta de Carvalho (está como "Quest - XXXXX" nas suas notas).</li>
+<li>Leva ao <a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Floresta de Carvalho<br />
+• Quest - XXXXX<br />
+•</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+<li><a class="interno" href="montanhas-marciais/reino-anao.html">Reino Anão</a></li>
+</ul></div></div><div class="no" style="left:2881px;top:-358px;width:304px;height:189px;border-color:#53dfdd;"><div class="cab"><a href="antigo-reino-de-comeraba/corrida-da-trapaca.html">Corrida da Trapaça ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Um grito corta a periferia e uma multidão se junta numa rua de terra. Moedas passam de mão em mão. No fim da rua, seis corredores esperam a largada: um deles é um halfling que pisca pra vocês, como se já soubesse quem vai ganhar.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Corrida clandestina com apostas, organizada por ladrões ligados aos Corvos Negros (ver <a class="interno" href="lago-da-torre/forcas-do-mal.html">Forcas do Mal</a>).</li>
+<li>Os players podem apostar, correr ou descobrir a trapaça: o resultado está comprado.</li>
+<li>Desmascarar a fraude rende inimigos na <a class="interno" href="regiao-do-sacro-imperio/periferia.html">Periferia</a> e um contato no submundo do S.I.</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/periferia.html">Periferia</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div><div class="no" style="left:2327px;top:-169px;width:376px;height:298px;border-color:#53dfdd;"><div class="cab"><a href="regiao-do-sacro-imperio/periferia.html">Periferia ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Do lado de fora das muralhas, o Sacro Império é outra cidade. As ruas são de terra batida, as casas são remendos de madeira e palha, e o cheiro de esgoto se mistura ao de pão queimado. Um padre distribui sopa na esquina, vigiado por dois templários que não tiram a mão das espadas. Daqui dá pra ver os sinos do castelo, mas ninguém aqui parece ter entrado lá.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>É a classe baixa do Império, que vive com pouco ou nada.</li>
+<li>Ponto de entrada natural pra <a class="interno" href="regiao-do-sacro-imperio/primeira-noite.html">Primeira Noite</a> e pra <a class="interno" href="antigo-reino-de-comeraba/corrida-da-trapaca.html">Corrida da Trapaça</a>.</li>
+<li>Moradores sabem coisas que a Igreja não conta: bom lugar pra boatos sobre a Ordem Satânica (ver <a class="interno" href="lago-da-torre/forcas-do-mal.html">Forcas do Mal</a>).</li>
+</ul>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="antigo-reino-de-comeraba/corrida-da-trapaca.html">Corrida da Trapaça</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/primeira-noite.html">Primeira Noite</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div><div class="no" style="left:1303px;top:-1540px;width:380px;height:186px;border-color:#53dfdd;"><div class="cab"><a href="../ordenar/livros-de-magias.html">Livros de Magias ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Numa estante trancada com corrente, longe dos olhos dos visitantes comuns, há livros cujas lombadas parecem respirar. Entre eles, alguns pergaminhos enrolados e selados com cera vermelha, com o brasão do Papa.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>Conteúdo: pergaminho de Arma Mágica, um Livro de Truques e um pergaminho de outra magia à sua escolha.</li>
+<li>A Igreja controla o acesso. Conseguir um exige favor, doação ou furto.</li>
+<li>Fica na <a class="interno" href="regiao-do-sacro-imperio/biblioteca-sagrada.html">Biblioteca Sagrada</a>.</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Pergaminho - "Arma Mágica"<br />
+• Livro de Truques<br />
+• Pergaminho - (alguma outra magia)</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/biblioteca-sagrada.html">Biblioteca Sagrada</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div><div class="no" style="left:1163px;top:-1240px;width:400px;height:208px;border-color:#a882ff;"><div class="cab"><a href="regiao-do-sacro-imperio/biblioteca-sagrada.html">Biblioteca Sagrada ↗</a></div><div class="conteudo"><blockquote>
+<p><strong>Leitura em voz alta</strong><br />
+Portas de carvalho do tamanho de três homens se abrem para um salão que parece não ter fim. Estantes sobem até onde a luz das velas alcança, ligadas por escadas e passarelas de madeira. O silêncio é tão grande que dá pra ouvir as páginas sendo viradas do outro lado do salão. Um escriba ergue os olhos, avalia vocês da cabeça aos pés e volta a escrever.</p>
+</blockquote>
+<h2>Para o mestre</h2>
+<ul>
+<li>É o patrimônio mais antigo do S.I., "onde todo o conhecimento descansa". Os Sagrados registraram tudo que viram em séculos de nomadismo.</li>
+<li>Aqui ficam os documentos gerais do RPG (ver <a class="interno" href="../docs/documentos-possiveis.html">Documentos Possíveis</a>).</li>
+<li>Dois enigmas guardam as seções restritas: <a class="interno" href="regiao-do-sacro-imperio/enigma-hanoy.html">Enigma Hanoy</a> e <a class="interno" href="regiao-do-sacro-imperio/enigma-xadrez-sombras.html">Enigma Xadrez - Sombras</a>.</li>
+<li>Livros de história de Komeku podem ser achados aqui (ver <a class="interno" href="../docs/ideias-recentes.html">Ideias recentes</a>).</li>
+</ul>
+<h2>Anotações</h2>
+<p>• Todos os Documentos gerais do Rpg<br />
+• Enigma da Torre de hanoy<br />
+• Enigma do xadrez<br />
+     - Anti Cristo</p>
+<h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/enigma-hanoy.html">Enigma Hanoy</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/enigma-xadrez-sombras.html">Enigma Xadrez - Sombras</a></li>
+<li><a class="interno" href="../ordenar/livros-de-magias.html">Livros de Magias</a></li>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div><div class="no" style="left:3238px;top:-128px;width:479px;height:260px;border-color:#ffffff;"><div class="cab"><a href="../ordenar/lore-enrabitus.html">Lore Enrabitus ↗</a></div><div class="conteudo"><h2>Relacionados</h2>
+<ul>
+<li><a class="interno" href="regiao-do-sacro-imperio/reino-sacro-imperio.html">Reino - Sacro Imperio</a></li>
+</ul></div></div></div></div><div class="dica">Arraste para mover · roda do mouse ou pinça para zoom</div><script>
+const palco=document.getElementById('palco');
+const mundo=document.getElementById('mundo');
+const limites=JSON.parse(mundo.dataset.limites);
+let escala=1, tx=0, ty=0;
+function aplicar(){mundo.style.transform='translate('+tx+'px,'+ty+'px) scale('+escala+')';}
+function enquadrar(){
+  const r=palco.getBoundingClientRect();
+  const larg=limites.maxX-limites.minX, alt=limites.maxY-limites.minY;
+  escala=Math.min(r.width/(larg+200), r.height/(alt+200));
+  tx=(r.width-larg*escala)/2-limites.minX*escala;
+  ty=(r.height-alt*escala)/2-limites.minY*escala;
+  aplicar();
+}
+function zoom(fator,cx,cy){
+  const nova=Math.min(4,Math.max(0.03,escala*fator));
+  tx=cx-(cx-tx)*(nova/escala);
+  ty=cy-(cy-ty)*(nova/escala);
+  escala=nova;
+  aplicar();
+}
+palco.addEventListener('wheel',e=>{
+  if(e.target.closest('.conteudo') && !e.ctrlKey){
+    const c=e.target.closest('.conteudo');
+    if(c.scrollHeight>c.clientHeight){return;}
+  }
+  e.preventDefault();
+  const r=palco.getBoundingClientRect();
+  let fator=0.9;
+  if(e.deltaY<0){fator=1.1;}
+  zoom(fator,e.clientX-r.left,e.clientY-r.top);
+},{passive:false});
+const toques=new Map();
+let ultimaDist=0;
+palco.addEventListener('pointerdown',e=>{
+  if(e.target.closest('a')){return;}
+  palco.setPointerCapture(e.pointerId);
+  toques.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  palco.style.cursor='grabbing';
+});
+palco.addEventListener('pointermove',e=>{
+  if(!toques.has(e.pointerId)){return;}
+  const antes=toques.get(e.pointerId);
+  toques.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(toques.size===1){
+    tx+=e.clientX-antes.x;
+    ty+=e.clientY-antes.y;
+    aplicar();
+    return;
+  }
+  const pts=[...toques.values()];
+  const d=Math.hypot(pts[0].x-pts[1].x,pts[0].y-pts[1].y);
+  const r=palco.getBoundingClientRect();
+  if(ultimaDist>0){zoom(d/ultimaDist,(pts[0].x+pts[1].x)/2-r.left,(pts[0].y+pts[1].y)/2-r.top);}
+  ultimaDist=d;
+});
+function soltar(e){toques.delete(e.pointerId);if(toques.size<2){ultimaDist=0;}if(toques.size===0){palco.style.cursor='grab';}}
+palco.addEventListener('pointerup',soltar);
+palco.addEventListener('pointercancel',soltar);
+window.addEventListener('resize',enquadrar);
+enquadrar();
+</script></body></html>
